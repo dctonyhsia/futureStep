@@ -2,8 +2,80 @@
 // 每則：tag 分類、title 標題、points 數字重點（條列）、watch 觀察重點、source 來源、url 原文
 // 數字會自動加粗顯示。更新方式：替換這個檔案的內容即可。
 window.NEWS_DATA = {
-  updated: "2026-12-03 06:20",
+  updated: "2026-12-03 12:04",
   items: [
+    {
+      tag: "管制",
+      title: "荷蘭總理批美 MATCH 法案「極其不明智」，將於 G20 與川普討論",
+      points: ["MATCH 法案擬限制艾司摩爾對中出售晶片設備，可能本月併入美國國防開支法案", "荷蘭稱若法案通過將設法阻止實施，並爭取歐盟形成一致立場", "G20 峰會 12/14～15 於邁阿密舉行，屆時將與川普討論"],
+      watch: "美歐對半導體設備出口管制的分歧擴大，設備供應鏈與對中銷售前景仍有變數。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9917460",
+      time: "2026-12-03 11:26"
+    },
+    {
+      tag: "大盤",
+      title: "台股盤中翻紅漲逾 600 點，10:43 報 41,803.94 點",
+      points: ["早盤低點 41,034.21 點，高點 41,928.33 點、漲 676.32 點，盤中震盪 894.12 點", "10:43 漲 551.93 點，成交值 4,603 億元", "電子類指數漲逾 1.8%；玻璃類漲逾 6%、塑膠類漲逾 5%；金融類跌逾 2%"],
+      watch: "盤中數字，資金由權值股轉向傳產與電子零組件，收盤前能否守住 41,500 點以上仍待觀察。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9917390",
+      time: "2026-12-03 11:08"
+    },
+    {
+      tag: "經濟",
+      title: "美國 11 月 ADP 民間就業增 7.6 萬人，略高於預期",
+      points: ["10 月下修為增 6.7 萬人；11 月比市場共識多 1,000 人", "教育與醫療服務增 4 萬人領先，休閒餐旅增 1.8 萬、金融增 1.3 萬、營建增 1.2 萬", "製造業與專業商業服務各減 5,000 人"],
+      watch: "就業「低裁員、低招聘」格局未變，週五官方非農與下週 Fed 決策才是利率走向關鍵。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9917340",
+      time: "2026-12-03 10:54"
+    },
+    {
+      tag: "外資",
+      title: "外資今年賣超台股逾 3 兆元，近 9 成集中台積電與 0050",
+      points: ["外資今年來累計賣超台股逾 3 兆元（依標題整理）", "賣超金額近 9 成集中在台積電與 0050（依標題整理）"],
+      watch: "外資賣壓集中在最大權值部位，外資動向仍是指數與台指期籌碼的主要變數。",
+      source: "經濟日報",
+      url: "https://news.google.com/rss/articles/CBMizANBVV95cUxNazQwNzkzdkJIb1V1M1ZiclFPWEpkbVBpeEJnVENZZmxUTF8tRjFLb2lFSzBwWTNjYTdVb01udG92T0xEZU9pTlFURG5MbkN5V3M1T2dITUwzMDQxdGRwUnRPa3ZaXzFiYU9icEhWQjVvNGg1a1p4bGgyajhIOThSNzZaZlNPc0wzckh0VGhWT2FSRGdodXBLZTd6cGlzLXcxZVhrTkdHU3ZSejB4UTBDT1RDLXI1eHBwMERQZkVPYlB5SDkwWlhIcDFwRXVFQ25YZ0dFZGdIYU1hSUdyd2psa2l6UXV5U3hkT3JZM09XRE0tZzYwU0piR2ZjanNIeGFsQy05QURSWXZ5VFA5Q2JZenFNVTloV3pobTBtbUZBc25MVlFzbVgtTTRzVUJHLV9YZDhIVjZ1ajRGZGtTblZZdWFXNVNjYmFGbVVPcU80Vzk0VEtGbXJrVnFsZ3lXT2N4OXZrMTYxeU5BeXBwSWpZVkNoMzNHNnpQZDMwdVhsMlFfaUVCcmtHN3NjTUQxUnByOFdnRk16Z3RKUWtoTUZDM3hHRVJ3MkpqODBLeG5qRTByM2p3SXh2TkQ5YmU0NF9nYlRGUlA4LW5SS0V3?oc=5",
+      time: "2026-12-03 10:53"
+    },
+    {
+      tag: "產業",
+      title: "應材：2027 年全球晶圓廠設備市場估成長逾三成",
+      points: ["先進邏輯／晶圓代工、DRAM、先進封裝合計貢獻約八成新增設備需求", "先進邏輯製程中，資料中心晶片投片量已與手機晶片相當，預期很快達手機的 2 倍", "應材估今年先進封裝業務營收增約九成，面板級封裝為明年成長來源"],
+      watch: "設備龍頭看法顯示 AI 資本支出尚未降溫，半導體設備與先進封裝景氣可望延續。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9917301",
+      time: "2026-12-03 10:43"
+    },
+    {
+      tag: "產業",
+      title: "集邦：第 4 季部分消費性 MLCC 漲 25～30%，AI 伺服器用漲 10～20%",
+      points: ["三星電機傳回絕科技大廠降價要求，並與多數客戶談妥明年第 1 季大幅調價", "集邦估第 4 季部分消費性 MLCC 漲 25～30%、AI 伺服器用產品漲 10～20%", "若 AI 拉貨力道延續，MLCC 報價仍有上修空間"],
+      watch: "被動元件進入賣方市場，漲價能否延續到明年第 1 季合約是產業景氣觀察點。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9917295",
+      time: "2026-12-03 10:42"
+    },
+    {
+      tag: "匯率",
+      title: "日圓盤中貶至 161.48 創 7 月下旬來新低，日美財長線上會商",
+      points: ["日圓盤中一度貶 0.4% 至 1 美元兌 161.48 日圓，跌破 160 後再破 161", "日本財務大臣片山皋月擬與美財長貝森特線上討論日圓疲軟", "交易員押注日本可能等下週 Fed 決策後才干預匯市"],
+      watch: "日圓逼近干預區間，若日本出手可能牽動美元與亞幣匯率波動。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9917219",
+      time: "2026-12-03 10:12"
+    },
+    {
+      tag: "展望",
+      title: "高盛資管 2027 展望：標普 500 約 70% 市值與 AI 相關",
+      points: ["標普 500 約 70% 市值歸類為構建或運用 AI 的企業，6 家 AI 服務商占指數約 17%", "美國實質殖利率接近 2008 年以來高點，AI 基礎建設日益依賴舉債", "預估除韓、台外的新興市場企業獲利未來兩年年均成長約 11%"],
+      watch: "資金成本高企下，市場重心從擴大 AI 曝險轉向辨識重疊風險與定價能力。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9917154",
+      time: "2026-12-03 09:58"
+    },
     {
       tag: "美股",
       title: "12/2 美股漲跌互見，費半跌 2.59% 收 9,626.80 點",
