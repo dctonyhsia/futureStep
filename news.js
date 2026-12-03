@@ -2,8 +2,107 @@
 // 每則：tag 分類、title 標題、points 數字重點（條列）、watch 觀察重點、source 來源、url 原文
 // 數字會自動加粗顯示。更新方式：替換這個檔案的內容即可。
 window.NEWS_DATA = {
-  updated: "2026-12-03 22:14",
+  updated: "2026-12-04 06:12",
   items: [
+    {
+      tag: "利率",
+      title: "川普稱 Fed 主席沃什利率決策前致電，再喊應降息",
+      points: ["依標題整理：川普表示聯準會主席沃什在利率決策前曾致電給他", "依標題整理：川普公開喊話美國應調降利率", "市場目前普遍預期下週 FOMC 升息，總統施壓方向與市場預期相反"],
+      watch: "白宮與 Fed 立場分歧可能放大下週 FOMC 前的利率與美元波動，留意 Fed 獨立性疑慮。",
+      source: "Investing.com（Google 新聞）",
+      url: "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3OTJHcUZjS19Sa0MxRlRYWGQwZWRwVGVaYVl0UmxnNE9qM1pNR19qcC1zemZicmpwZTR2MjR4UjAyVU1YRzVEVTN3Y3hVb1FHeWdFR2xscm9CNDVVaEJCd0RDQzA5Rl9MeUE?oc=5",
+      time: "2026-12-04 05:45"
+    },
+    {
+      tag: "期貨",
+      title: "12/3 台指期夜盤收 42,261 點，漲 239 點",
+      points: ["夜盤盤中一度跌至 41,033 點、晚間 10 點報 41,440 點跌 582 點，尾盤翻紅", "小台 42,256 點、微台 42,258 點；電子期 2,637.3 點、半導體 30 期 14,110 點", "美股期：那斯達克 100 期 27,625 點漲 100 點、費半期 10,006 點漲 189 點；黃金 US 期漲 77.5 點"],
+      watch: "夜盤高低差逾千點，非農與下週 FOMC 前波動仍大，42,000 點攻防是日盤焦點。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/11112/9919282",
+      time: "2026-12-04 05:21"
+    },
+    {
+      tag: "原油",
+      title: "美國庫存增加、產量創高，布蘭特跌 2.5% 收 92.94 美元",
+      points: ["布蘭特原油期貨跌 2.39 美元、收每桶 92.94 美元", "西德州原油期貨跌 2.63 美元（-3%）、收每桶 84.36 美元", "美國原油庫存增加、國內產量創新高，壓過波斯灣油輪遇襲的供給疑慮"],
+      watch: "供給面轉寬鬆壓抑油價，有助緩解通膨預期；地緣風險仍是反向變數。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9919283",
+      time: "2026-12-04 05:21"
+    },
+    {
+      tag: "管制",
+      title: "黃仁勳參院作證：相信搭載輝達晶片的電腦遭走私至中國",
+      points: ["參院銀行委員會兩黨議員就 AI 晶片走私與國安疑慮質詢", "黃仁勳稱輝達未將受管制晶片賣給認定會轉運中國的客戶，承諾持續調查 Megaspeed 案並配合政府", "書面證詞提及強化安全長職權與出口管制合規機制；商務部長盧特尼克 12/17 赴同委員會"],
+      watch: "國會對 AI 晶片出口管制的監督持續升溫，後續立法或管制收緊是半導體供應鏈的政策風險。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9919271",
+      time: "2026-12-04 04:45"
+    },
+    {
+      tag: "資安",
+      title: "八大科技公司籲升級後量子加密，比特幣一度跌 14.1% 至 50,790 美元",
+      points: ["OpenAI、Anthropic、Google、亞馬遜、微軟、蘋果等 8 家發聯合聲明，敦促加速採用後量子密碼學", "比特幣 12/3 一度跌 14.1% 至 50,790.79 美元，為 2024 年 2 月來最低；乙太幣跌逾 9%", "黃金現貨盤中漲 3.2% 至每英兩 3,778.09 美元；美股資安類股普遍漲 8～9%"],
+      watch: "AI 破解加密的疑慮從加密貨幣擴散到風險偏好，資金流向避險資產與資安題材。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9919075",
+      time: "2026-12-04 03:50"
+    },
+    {
+      tag: "匯率",
+      title: "美日財長視訊會談日圓前景，市場預期聯合干預",
+      points: ["貝森特與片山皋月討論日圓前景與外匯市場，日方重申過度波動必要時將行動", "日圓 3 日盤中升 0.3% 至 160.40，隨後在 160.6 附近；7 月低點 163.99", "CFTC：截至 11/24 當週避險基金日圓淨空單減逾一半，為 9/22 來最低"],
+      watch: "美日利差仍大，干預效果恐有限；日銀 12 月會議是否升息是下一個觀察點。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9919244",
+      time: "2026-12-04 03:00"
+    },
+    {
+      tag: "經濟",
+      title: "WEF：2032 年全球淨增 8,900 萬個工作，AI 是最大變數",
+      points: ["2032 年前全球新增 2.17 億、消失 1.28 億個工作；AI 創造約 1,900 萬、取代約 1,800 萬", "農業、營建、照護合計可增 3,000 萬個；收銀員減約 1,100 萬個", "AI／機器學習職缺可望增 38%，網頁開發與軟體測試分別減 22%、16%"],
+      watch: "AI 對勞動市場是結構重分配而非總量萎縮，再訓練缺口擴大值得政策面關注。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9919080",
+      time: "2026-12-04 02:26"
+    },
+    {
+      tag: "能源",
+      title: "歐盟發布首個核融合策略，目標 2034 年前備妥商業化條件",
+      points: ["將新建磁約束核融合示範電廠與雷射核融合技術支援廠兩座設施", "2027 年前投入 1.5 億歐元成立官民夥伴專案；EIC 另提供 4,000 萬歐元支持新創", "全球逾 40 國推動核融合研究、80 多家新創投入，相關設施約 160 座"],
+      watch: "核融合從研究轉向商業化路線，歐洲能源政策長線加碼，短期金額規模仍小。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9919076",
+      time: "2026-12-04 02:26"
+    },
+    {
+      tag: "政策",
+      title: "龍潭科學園區三期擴建獲政院核定，目標 2028 年底取得用地",
+      points: ["竹科管理局：延宕三年的龍科三期擴建獲行政院核定", "水電規畫、環評、土地開發許可、用地取得採「平行作業」同步啟動", "供應鏈稱規劃 3 座 1.4 奈米及以下先進製程晶圓廠，投資規模估逾 1 兆元（業界估計）"],
+      watch: "先進製程用地瓶頸鬆動，有利國內半導體資本支出延續，水電供應仍是關鍵。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9919071",
+      time: "2026-12-04 01:50"
+    },
+    {
+      tag: "晶片",
+      title: "AI 代理帶動 CPU 需求，部分晶片傳漲價、2027 年伺服器 CPU 出貨估增逾四成",
+      points: ["依標題整理：AI 代理人應用催生 CPU 新需求", "依標題整理：Intel、高通部分晶片傳出漲價", "依標題整理：2027 年伺服器 CPU 出貨量估年增逾 40%"],
+      watch: "AI 需求由 GPU 外溢到通用運算，伺服器 CPU 報價與出貨是明年景氣觀察指標。",
+      source: "Google 新聞",
+      url: "https://news.google.com/rss/articles/CBMiqwRBVV95cUxOWXpKOHUtSWxQQTA0cEdFMEI0NHRtOHZRaVJjZDZLalVUMFBmWC1LcTIzdEFreXFJc3U3S0ptWHlHQ2dCSW9IbGNpdnVpakdLZUZVOXQ1TkxSRTZzc04wanNxVEVyT1ZLTWl3RXhGVzh0bmxQajFlNldiN0d3clJHU0hORmozVmFwQ2dKRERBUjUtdkRTdUdOZC1TdXJTTy05MmJOZFd4ZE83RXJXc2poYnRET3dZNmdCbEFGbVlBMXAxSmhLa09fbWlnVlJCZ2Q3VnVvUmpueXdQVGJhRi1Rd3VnTGRmdnBpSS11RnRTaEpHdlAwc0VCeFBRYkZSLTRHNmttaVFuMTlfWFRtak5Fd082b2k4cmlsT0xJUThEaXh3b0tRLVg4ZmtvQVpDVUZseGk1aWRHaE5UdVQtS2djcHg3YTZ3QWpUbXc0RFlwVXNNemxETFlnR19IREpMZjJFNnBfSldOb2l0VExBV2xGOVNRZ254TWh5dUQ0V1FUWTZ0bXdlRDN1aHlWMW5XcTBGV0J5bDVjQkRGSGFnOVVKcW9BRzY4Wjh5MmlIcVhQT2hSMjZzWnNVRUdHNVhzOXFXa2o0S0xwSU1abGFpS1JXZmdFWlhTY0ZWR0hCSW1qUV9xY0lESmxhcGtHd2JzZE5BZkNqSXZnWW5SSmVucUs0WUcyOWVSWVcxc1JGRHBkdDFTZDFhZk9VSGhmekw5bHhuUVVfcTg0bEVoZ0U?oc=5",
+      time: "2026-12-04 00:05"
+    },
+    {
+      tag: "產業",
+      title: "陸雲端業者傳向輝達訂逾千萬顆 RTX Pro 5500，供需缺口大",
+      points: ["The Information：字節、阿里、騰訊等陸 CSP 訂購逾 1,000 萬顆，總額逾千億美元", "輝達員工稱未來 1～2 年計畫生產約 600 萬顆；單價約 1.1 萬美元，約 660 億美元規模", "該晶片符合美國現行出口管制，最快年底前開始交付"],
+      watch: "合規晶片成陸 AI 算力替代方案，出貨進度與美方管制是否再收緊為後續變數。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9918808",
+      time: "2026-12-03 23:58"
+    },
     {
       tag: "管制",
       title: "美商務部長盧特尼克 12/17 赴參院，就輝達問題接受詢問",
