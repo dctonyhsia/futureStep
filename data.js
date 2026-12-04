@@ -638,7 +638,7 @@ const SITE_DATA = {
   //   沒有公布的數字填 null；note：備註（可省略），會顯示在表格裡
   // 臺指選擇權波動率指數 VIXTWN：期交所官方每日收盤值（小數 2 位，未重算）；rows：[日期, 收盤值]
   twVix: {
-    updated: "2026/12/04",
+    updated: "2026/12/05",
     source: "臺灣期貨交易所",
     rows: [
       ["2026-08-03", 39.46], ["2026-08-04", 38.90], ["2026-08-05", 35.36], ["2026-08-06", 36.07], ["2026-08-07", 35.46],
@@ -657,11 +657,11 @@ const SITE_DATA = {
       ["2026-11-09", 43.80], ["2026-11-10", 40.06], ["2026-11-11", 38.30], ["2026-11-12", 40.28], ["2026-11-13", 37.84],
       ["2026-11-16", 48.85], ["2026-11-17", 49.55], ["2026-11-18", 45.77], ["2026-11-19", 49.29], ["2026-11-20", 52.13],
       ["2026-11-23", 55.36], ["2026-11-24", 26.18], ["2026-11-25", 58.38], ["2026-11-26", 55.18], ["2026-11-27", 51.94],
-      ["2026-11-30", 44.28], ["2026-12-01", 42.46], ["2026-12-02", 42.01], ["2026-12-03", 39.96],
+      ["2026-11-30", 44.28], ["2026-12-01", 42.46], ["2026-12-02", 42.01], ["2026-12-03", 39.96], ["2026-12-04", 42.77],
     ],
   },
   usNfp: {
-    updated: "2026/11/26",
+    updated: "2026/12/05",
     source: "美國勞工統計局 BLS",
     rows: [
       { m: "2021-01", nfp: 315, ur: 6.41, aheMoM: 0.07, aheYoY: 5.28, lfpr: 61.4, level: 142863, nfpNSA: -2629, urNSA: 6.81, aheMoMNSA: 0.74, aheYoYNSA: 5.25, lfprNSA: 61.0, levelNSA: 140975 },
@@ -732,8 +732,9 @@ const SITE_DATA = {
       { m: "2026-06", nfp: 31, ur: 4.19, aheMoM: 0.27, aheYoY: 3.38, lfpr: 61.5, level: 158892, nfpNSA: 348, urNSA: 4.39, aheMoMNSA: -0.32, aheYoYNSA: 2.70, lfprNSA: 61.9, levelNSA: 159734 },
       { m: "2026-07", nfp: -10, ur: 4.09, aheMoM: 0.13, aheYoY: 3.21, lfpr: 61.4, level: 158882, nfpNSA: -1025, urNSA: 4.37, aheMoMNSA: 0.38, aheYoYNSA: 3.14, lfprNSA: 61.8, levelNSA: 158709 },
       { m: "2026-08", nfp: 186, ur: 4.14, aheMoM: 0.32, aheYoY: 3.11, lfpr: 61.6, level: 159068, nfpNSA: 201, urNSA: 4.34, aheMoMNSA: 0.91, aheYoYNSA: 3.79, lfprNSA: 61.7, levelNSA: 158910 },
-      { m: "2026-09", nfp: 60, ur: 4.18, aheMoM: 0.26, aheYoY: 3.16, lfpr: 61.8, level: 159128, nfpNSA: 344, urNSA: 4.03, aheMoMNSA: -0.13, aheYoYNSA: 3.06, lfprNSA: 61.8, levelNSA: 159254 },
-      { m: "2026-10", nfp: 165, ur: 4.14, aheMoM: 0.37, aheYoY: 3.12, lfpr: 61.9, level: 159293, nfpNSA: 1023, urNSA: 3.93, aheMoMNSA: 0.50, aheYoYNSA: 3.13, lfprNSA: 62.0, levelNSA: 160277 },
+      { m: "2026-09", nfp: 3, ur: 4.18, aheMoM: 0.32, aheYoY: 3.22, lfpr: 61.8, level: 159071, nfpNSA: 307, urNSA: 4.03, aheMoMNSA: -0.08, aheYoYNSA: 3.11, lfprNSA: 61.8, levelNSA: 159217 },
+      { m: "2026-10", nfp: 144, ur: 4.14, aheMoM: 0.37, aheYoY: 3.18, lfpr: 61.9, level: 159215, nfpNSA: 1040, urNSA: 3.93, aheMoMNSA: 0.53, aheYoYNSA: 3.21, lfprNSA: 62.0, levelNSA: 160257 },
+      { m: "2026-11", nfp: -6, ur: 4.03, aheMoM: 0.21, aheYoY: 2.97, lfpr: 61.8, level: 159209, nfpNSA: 97, urNSA: 3.78, aheMoMNSA: 0.68, aheYoYNSA: 2.99, lfprNSA: 61.8, levelNSA: 160354 },
     ],
   },
 
