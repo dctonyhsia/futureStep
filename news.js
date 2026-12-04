@@ -2,8 +2,125 @@
 // 每則：tag 分類、title 標題、points 數字重點（條列）、watch 觀察重點、source 來源、url 原文
 // 數字會自動加粗顯示。更新方式：替換這個檔案的內容即可。
 window.NEWS_DATA = {
-  updated: "2026-12-04 06:12",
+  updated: "2026-12-04 17:14",
   items: [
+    {
+      tag: "經濟",
+      title: "摩根大通：美國 AI 投資年規模最高 1.2 兆美元，台韓列主要受惠國",
+      points: ["預期美國每年 AI 投資未來幾年最高達 1.2 兆美元，之後在約 8,000 億美元趨穩", "上調韓國 2026 年起長期經濟成長預測 0.3 個百分點", "同時示警：產能擴張恐加劇價格競爭，台韓半導體高利潤率 10～15 年內難以維持"],
+      watch: "外資對 AI 長期資本支出仍偏正向，但對產業利潤率的保留看法值得留意。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9920686",
+      time: "2026-12-04 16:54"
+    },
+    {
+      tag: "航運",
+      title: "SCFI 連 2 漲至 3,606 點，歐洲線週漲 7.7%",
+      points: ["SCFI 上漲 36.9 點至 3,606.44 點，週漲 1.03%", "遠東—歐洲每 TEU 2,623 美元、週漲 7.72%；地中海線 4,394 美元、漲 3.12%", "美西每 FEU 6,091 美元、跌 4.18%；美東 8,096 美元、跌 2%"],
+      watch: "歐洲線進入長約談判尾聲帶動報價，美線則持續回落，運價呈現歐強美弱。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9920681",
+      time: "2026-12-04 16:52"
+    },
+    {
+      tag: "國際",
+      title: "OpenAI 營收傳未達標，韓股收跌 5%、日經跌 2.7%",
+      points: ["華爾街日報報導 OpenAI 第 4 季營收不如內部預期，KOSPI 由盤初漲約 3% 轉為收跌 5%", "日經 225 跌 1,665.17 點（-2.70%）收 59,944.73 點，終止連 6 漲；TOPIX 跌 1.73%", "東京、台北股市跌逾 2%，香港、上海等亞股同步收低；比特幣昨日跌 12% 後續弱"],
+      watch: "AI 投資回報疑慮再起，亞股科技權值重的市場跌幅最深，短線情緒偏保守。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9920663",
+      time: "2026-12-04 16:45"
+    },
+    {
+      tag: "匯率",
+      title: "新台幣收 32.981 元，貶 3.5 分",
+      points: ["收盤 32.981 元、貶 3.5 分（-0.11%），成交金額 23.88 億美元", "開盤 32.92 元，盤中最高 32.914 元、最低 33.074 元"],
+      watch: "外資賣超台股下新台幣小貶，盤中再度測試 33 元，該關卡仍是短線觀察點。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/12509/9920596",
+      time: "2026-12-04 16:22"
+    },
+    {
+      tag: "利率",
+      title: "下週焦點：Fed 利率決議、美國 11 月 CPI",
+      points: ["依標題整理：下週將公布聯準會利率決議", "依標題整理：美國 11 月 CPI 同週發布"],
+      watch: "經濟日報引述投顧看法指市場預期 Fed 下週升息 1 碼，決議與 CPI 將左右全球資金與匯率方向。",
+      source: "富聯網",
+      url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ1hObXh1LTVYQ3dKSFY1clR2TlV6OFYzcm94M3ZzcWFTWmpDXzRlUlQzajQ1aHFSM2dWc3IyNXBMWWpKMko5M05aSXkxYk93dnlwbWV0Y2lVcDRUVTdfemhocW1FQUljdGdvdGdEQXYwWVB0eng0NzhjNGJWc2h0YW5pa1VDU21a?oc=5",
+      time: "2026-12-04 16:19"
+    },
+    {
+      tag: "產業",
+      title: "TrendForce 下修 2027 年 AI 伺服器出貨年增至近 30%",
+      points: ["2027 年 AI server 出貨年增率由 36% 下修至近 30%；GPU 加速器出貨年增約 30%", "九大 CSP 2027 年資本支出估約 1.46 兆美元，年增率收斂至約 55%", "2028 年 AI server 出貨年增恐降至約 10%；美國 BIS 新管制令衝擊東南亞 Neocloud 需求"],
+      watch: "出口管制與 CSP 資本支出放緩是 AI 供應鏈 2027～2028 年的主要變數，成長仍在但斜率趨緩。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9920545",
+      time: "2026-12-04 16:01"
+    },
+    {
+      tag: "外資",
+      title: "外資賣超 412.18 億，三大法人合計賣超 411.47 億",
+      points: ["外資及陸資賣超 412.18 億元，前一交易日為買超", "投信買超 49.92 億元，自營商賣超 49.21 億元", "大盤成交值 8,507.67 億元"],
+      watch: "外資單日由買轉賣逾 400 億，投信持續承接，年底前外資動向仍主導指數方向。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9920448",
+      time: "2026-12-04 15:21"
+    },
+    {
+      tag: "大盤",
+      title: "台股開高走低收跌 1,079 點至 40,963 點，週線仍連 2 紅",
+      points: ["加權指數收 40,963.46 點、跌 1,079.63 點；盤中高低差 1,528.73 點，成交 8,507.67 億元", "上市 284 家上漲、813 家下跌；8 大類股全黑，電子組件跌 3.96%、半導體跌 2.47%", "週線漲 1,655.38 點；資訊服務類股逆勢漲 4.59%"],
+      watch: "費半大漲 3.9% 卻未能撐住台股，下週 Fed 利率決議前買盤轉觀望，41,000 點得而復失。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9920447",
+      time: "2026-12-04 15:21"
+    },
+    {
+      tag: "能源",
+      title: "再生能源占全球發電量近 34%，首度超過燃煤",
+      points: ["Ember：去年再生能源占全球發電近 34%，高於燃煤 33%；新增發電容量近 86% 來自再生能源", "COP31 約 80 國支持自願協議，目標 2035 年電力占全球能源消費由約 21% 提高至 35%", "IEA：全球等待併網的再生能源與儲能計畫合計達 3,000GW"],
+      watch: "發電成本下降與能源安全帶動投資，但電網與儲能不足仍是擴張瓶頸。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9920347",
+      time: "2026-12-04 14:46"
+    },
+    {
+      tag: "利率",
+      title: "美國房貸利率衝破 7.4%，申請量單週減 3.6%",
+      points: ["依標題整理：美國房貸利率升破 7.4%", "依標題整理：房貸申請量單週下滑 3.6%"],
+      watch: "高利率持續壓抑美國房市需求，為 Fed 決策的觀察指標之一。",
+      source: "商傳媒",
+      url: "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQaVFSZzRNTjlYYkNiYlROZFpYV0xmZkV5UHVqX3NwZWxkZTVNTWRuMDVhOU5xaTdoS3B0dEFzMHVKUjluRlRmNG05WDJTZHZYbE1fd3hLWkZDU2JsbVlLeUFOS21oalFXSTdKTVBRMXlBVHR2OE4yZWxaTkh3Q0J5emFxSDdiSk01aEtiRDBnSEtHVjg5bU1uY25ER2ZZaXR3amMwUFo5WHROQmx5VWVOeTdMTXVvcWJsekVIbjFVV0pkYzZsVXA4WkpQaTE4d2ZNU0VnSFJCbjZzZm4za1I3WG9DakZZZWhrS2dOWGMycWxQQ0ZYdmQ0YmhKa3hkM2VDSXYtVWhsX0J3ekxNR1JCa09nek5xWTlTb2N3X0l5X0dfbXg2NjBzQk9JTDZoaHdxblhXMTJ5elBiVmszWHctRVBabm5NRzd5RkZQMG5pRWotTE9scFRsUnFhTQ?oc=5",
+      time: "2026-12-04 14:23"
+    },
+    {
+      tag: "期貨",
+      title: "12 月電子期跌 90 點、金融期跌 70 點，雙雙逆價差",
+      points: ["12 月電子期收 2,545 點、跌 90 點，逆價差 13.8 點；成交 108 口", "12 月金融期收 3,160.2 點、跌 70 點，逆價差 13.26 點；成交 170 口", "電子現貨跌 72.49 點、金融現貨跌 55.99 點"],
+      watch: "類股期貨跌幅大於現貨，反映盤後避險需求偏高。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/11112/9920270",
+      time: "2026-12-04 14:13"
+    },
+    {
+      tag: "期貨",
+      title: "12 月台指期收 40,690 點跌 1,332 點，逆價差擴至 273 點",
+      points: ["12 月台指期收 40,690 點、跌 1,332 點，成交 7 萬 4,928 口", "與現貨 40,963.46 點相比逆價差 273.46 點", "明年 1 月台指期收 40,804 點、跌 1,327 點"],
+      watch: "期貨跌幅大於現貨、逆價差明顯擴大，夜盤能否守住 40,000 點是關鍵。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/11112/9920268",
+      time: "2026-12-04 14:12"
+    },
+    {
+      tag: "美債",
+      title: "靜待非農就業報告，美 10 年債殖利率守穩 5%",
+      points: ["依標題整理：美國 10 年期公債殖利率維持在 5% 附近", "依標題整理：市場等待美國非農就業報告"],
+      watch: "10 年債殖利率在 5% 高檔，非農數據將影響下週 Fed 決議預期。",
+      source: "MoneyDJ",
+      url: "https://news.google.com/rss/articles/CBMikgFBVV95cUxOREREMEFfdzFtVlFNTFc3RUFnOEJVVlBDWFlGdXRNV3luS2JHZHNjX3FEdU82NG9Vczc0OHBWcm1ib3ZxajNOejhpYklOSHhpTW02a1JJbi03VlV1Q2Z3TlFBdGxVSlB2ZVMwMkdVaUJJcHN0aHo2Mmt2MDgtR1JhNmJ3M1gzZFBKNVpFbXJTTWU1QQ?oc=5",
+      time: "2026-12-04 06:59"
+    },
     {
       tag: "利率",
       title: "川普稱 Fed 主席沃什利率決策前致電，再喊應降息",
