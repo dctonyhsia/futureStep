@@ -2,8 +2,125 @@
 // 每則：tag 分類、title 標題、points 數字重點（條列）、watch 觀察重點、source 來源、url 原文
 // 數字會自動加粗顯示。更新方式：替換這個檔案的內容即可。
 window.NEWS_DATA = {
-  updated: "2026-12-08 06:20",
+  updated: "2026-12-08 12:07",
   items: [
+    {
+      tag: "大盤",
+      title: "台股盤中由黑翻紅，高低震盪逾千點、10:43 漲 262 點",
+      points: ["早盤最低 38,243.98 點、最高 39,253.95 點，高低差 1,009.97 點", "10:43 加權指數 39,148.66 點，漲 262.38 點，成交值 3,539 億元", "電子類股指數漲 0.95%；紡織漲逾 3%、電纜漲逾 2%，傳產多數走強"],
+      watch: "費半前一晚跌近 4% 下早盤急殺後回穩，留意午後能否守住 39,000 點與收盤量能。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9926664",
+      time: "2026-12-08 11:07"
+    },
+    {
+      tag: "政策",
+      title: "國安基金：仍全力維持台股穩定，未縮手",
+      points: ["國安基金 11/6 臨時委員會授權後已進場護盤", "媒體估已動用近 2,000 億元；國安基金表示護盤期間不說明金額", "法定向銀行借款上限為 2,000 億元"],
+      watch: "護盤額度接近上限的疑慮仍在，市場關注後續資金來源與退場時點。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9926434",
+      time: "2026-12-08 09:54"
+    },
+    {
+      tag: "匯率",
+      title: "新台幣開盤貶 0.2 分，報 32.957 元",
+      points: ["新台幣兌美元以 32.957 元開盤，貶 0.2 分", "開盤交易區間 32.956～32.957 元"],
+      watch: "Fed 本週利率決策前美元偏強，盤中匯價走勢留意外資匯出動向。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9926380",
+      time: "2026-12-08 09:30"
+    },
+    {
+      tag: "政策",
+      title: "美國會研議 3 法案，加嚴對中先進晶片管制",
+      points: ["「晶片安全法案」：建立出口晶片位置驗證機制，疑遭轉運須通報", "「AI 看守法案」：強化國會對商務部晶片出口決策的監督", "「MATCH 法案」：要求盟國對晶片製造設備輸中採類似限制"],
+      watch: "兩黨擬在年底前附加於必過法案，設備出口限制若擴及盟國，半導體設備鏈影響值得追蹤。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9926420",
+      time: "2026-12-08 09:45"
+    },
+    {
+      tag: "產業",
+      title: "紐時：東南亞約 6 成算力由中企使用，美資投入近 75 億美元",
+      points: ["截至 9 月底美國投資人投入東南亞涉中資料中心相關企業近 75 億美元", "馬、星、印尼、泰國 85 座大型資料中心中至少 29 座具中資背景或中國客戶", "SemiAnalysis 估東南亞資料中心產業已吸引約 500 億美元外部資金"],
+      watch: "美方新規預計明年 2 月全面生效，東南亞資料中心須取得許可才能向中企提供算力，AI 伺服器出貨流向恐受影響。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9926364",
+      time: "2026-12-08 09:22"
+    },
+    {
+      tag: "政策",
+      title: "國會證詞：美政府曾考慮對 H200 銷中抽成最高 25%",
+      points: ["川普政府曾考慮 5%、10%、15%、25% 等抽成比例", "原期望 H20 銷中營收分潤 15%，因出貨量少未支付", "晶片追蹤系統目前納入逾 10 萬顆 GPU，不適用舊世代晶片"],
+      watch: "對中晶片出口條件與追蹤要求可能趨嚴，AI 晶片輸中政策不確定性升高。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9926692",
+      time: "2026-12-08 11:12"
+    },
+    {
+      tag: "國際",
+      title: "日本 Q3 GDP 下修為年化萎縮 0.8%，市場仍押日銀下週升息",
+      points: ["Q3 實質 GDP 季減 0.2%、年化萎縮 0.8%（初估萎縮 0.1%）", "出口季減 0.9%、進口增 2.5%；企業資本支出上修至季增 1.8%", "10 月實質薪資年增 0.9%（連 10 個月成長），家庭支出減 1.4%"],
+      watch: "市場預期日銀 12/17～18 升息 1 碼至 1.5%，日圓與套利交易變化牽動亞股資金。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9926417",
+      time: "2026-12-08 09:41"
+    },
+    {
+      tag: "經濟",
+      title: "萬寶華：台灣明年首季就業展望淨值 25%，金融保險業降溫",
+      points: ["台灣 600 位雇主中 39% 預計增聘、15% 減少；季調後淨值 25%，亞太第 9", "飯店觀光業 37% 居冠、季增 19 個百分點；科技資訊業 34%", "金融保險業降至 14%，較上季下降 17 個百分點"],
+      watch: "科技業徵才仍強、金融業轉趨保守，反映銀行合併整合與股市波動影響。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9926825",
+      time: "2026-12-08 11:49"
+    },
+    {
+      tag: "原料",
+      title: "澳洲對 4 名涉中投資人提訴，要求處分重稀土礦商持股",
+      points: ["4 名投資人未依令在 7 月前出售北方礦業持股", "該礦場主產鏑、鋱等重稀土，定位為非中國供應鏈", "澳洲 5 月曾對 6 名涉中投資人發出處分令"],
+      watch: "各國收緊關鍵礦產外資審查，稀土供應鏈「去中化」持續推進。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9926349",
+      time: "2026-12-08 09:12"
+    },
+    {
+      tag: "利率",
+      title: "五大銀行看 Fed 年底升息一碼，明年利率有機會攀 4.75%",
+      points: ["依標題整理", "五大銀行預期 Fed 本週（年底）升息 1 碼", "明年政策利率上看 4.75%"],
+      watch: "本週 FOMC 結果與點陣圖將牽動美債殖利率與新台幣走勢。",
+      source: "聯合新聞網",
+      url: "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ENDRqTTd4S0dLYTFJYlNjYkRpSnVELU9uRHRtRzlLbzZhNkpfc09qQXl5c004bUlUMHF6R2R2eUJiZ1FCTm54YjRFUHQ5Q0hD0gFWQVVfeXFMTnBKcFFIUmJEczBycHU0dWJOWlpQNUh3bHJlS0JjeGFpdUNoSmQ3czF5UXJncnM2dHhuZlEzQmZPQUMyamJvWnR0MGxUQXJ5cUpmN1c2QWc?oc=5",
+      time: "2026-12-08 10:50"
+    },
+    {
+      tag: "央行",
+      title: "超級央行週登場，美、加、紐料接力升息",
+      points: ["依標題整理", "本週美國、加拿大、紐西蘭央行料相繼升息"],
+      watch: "多國同步緊縮，全球資金成本走高，留意風險資產評價壓力。",
+      source: "信傳媒",
+      url: "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45UVJRUEFySWRlSGFuSER5U3NXNmxrcWdlcFZwb1EySE1nQWY1VWZsZV8zQ1VQblRRZ196SzNiOE5mV3JxNUFxQk5TZ0l6bFZXd1gtVnlKbzN1dw?oc=5",
+      time: "2026-12-08 08:15"
+    },
+    {
+      tag: "債市",
+      title: "Fed 決策倒數，美 10 年債殖利率逼近 5% 關卡",
+      points: ["依標題整理", "美國 10 年期公債殖利率在 5% 附近，快跌破 5%"],
+      watch: "殖利率 5% 關卡攸關股市評價，Fed 會後走向是關鍵。",
+      source: "MoneyDJ",
+      url: "https://news.google.com/rss/articles/CBMikgFBVV95cUxONWFmcFgxRFp6WVRObFFaVWMzVEtCZHRiX2UzWThybFUxcl9ZczhQX3VjUFVaS3NNZU1MeS0zeEIwZGk0WF9JQVZtVWpsOXkwY2FDbzRJLXZWdV9PWm82Z2VrOURfZnR3X01QMjdtWTVXalU2QmszRDRjZ09rVzhKMWpxQVZUNEVrQ2RVQU1YbndtUQ?oc=5",
+      time: "2026-12-08 06:53"
+    },
+    {
+      tag: "黃金",
+      title: "金價自逾兩週高點回落，投資人獲利了結等待 Fed",
+      points: ["依標題整理", "金價自逾兩週高點回落，投資人獲利了結", "市場等待本週 Fed 利率決策"],
+      watch: "升息預期壓抑金價，CPI 若高於預期恐加大波動。",
+      source: "鉅亨網",
+      url: "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ndmh0UWNNazg4WGdMRF8yYkFnbFNIR25TS3RrNnNQZ2Y3TU5UdDJqV0VOY0YxRmpLYXcwY3p4NFZMMmRhMjZyY3h5aw?oc=5",
+      time: "2026-12-08 06:53"
+    },
     {
       tag: "政策",
       title: "川普：政府若停擺恐撤回駐亞洲、歐洲美軍",
