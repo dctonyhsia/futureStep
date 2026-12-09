@@ -2,8 +2,107 @@
 // 每則：tag 分類、title 標題、points 數字重點（條列）、watch 觀察重點、source 來源、url 原文
 // 數字會自動加粗顯示。更新方式：替換這個檔案的內容即可。
 window.NEWS_DATA = {
-  updated: "2026-12-09 12:15",
+  updated: "2026-12-09 22:25",
   items: [
+    {
+      tag: "匯率",
+      title: "美元指數創 19 個月新高，市場上調 Fed 升息路徑預期",
+      points: ["美元指數創 19 個月新高（依標題整理）", "市場同步上調聯準會利率路徑預期（依標題整理）"],
+      watch: "美元走強若延續，新台幣與亞幣承壓，外資匯出動向需留意。",
+      source: "商傳媒（Google News）",
+      url: "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNbnVQWU1QVTAwOVFzbGZmN0ZRaGEwSVI0MVpoaS1FejZiQmlQRkdJLU96d3oyWEtxb3hlMk4wQXJEZFZzdUhtb1FkSUVzQUJxYWotS2JkTGpzY29UN011ZVBvWWpLem9WTHRLb1FhcHlEUzBMZ1Njd2JQbWJnbll5U3J2cWhjT3ZWakRuX3F0bFNBX1RsNThESURxbGVsMzBmX1JfMGdwT0VCWTQzRkZLNjVGelMxeGtRWUxaRExXWkV2WW56dUFDdklkNXh3aUhhTzJSQS15QXZzT2g4WWNoMWZkLXlPdlJBMFJUSDJyUFlVN2tnbVR1Vjd1WHZ1RkQ0QTVkVnJwMmtPZ3lmRjE1ZmVET3RrcjBTWF8zTTU3c3BodDlzQXpncTlpc2VtRHdzTml0b1Q3RDBhWk1BeThQdTBjeXJJTm02SnlNeHZNcWU4XzV6Z1cwSWdRUmh0X1BlbmNMMkd1bW1FOHFOVTNnVXJ6dWZCRmVCZ3o5S2hrTEdFbGNyWGdpc2pjS2UtYl9OUmpsbUI0MmJqMVdmMzdXSHExQjNQcVFJeWc?oc=5",
+      time: "2026-12-09 21:53"
+    },
+    {
+      tag: "產業",
+      title: "中科前 10 月營業額 1.15 兆元、年增 26.3%，全年估破 1.3 兆元新高",
+      points: ["前 10 月營業額 1.15 兆元，較 2025 年同期成長 26.3%", "全年營業額預估突破 1.3 兆元，動能來自 HPC 晶片與記憶體需求", "園區 1.4 奈米新廠首座廠房預計明年 4 月完工裝機、下半年投產"],
+      watch: "園區營收創高反映 AI 半導體投資延續，先進製程擴產時程是設備鏈訂單指標。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9930618",
+      time: "2026-12-09 21:34"
+    },
+    {
+      tag: "利率",
+      title: "Fed 本週升 1 碼幾成定局，市場轉看明年還升幾次",
+      points: ["美國核心通膨（截至 10 月底三個月）年增率由 3.3% 加速至 3.6%", "決策於台灣時間 10 日凌晨 3 時公布，預期升息 1 碼（0.25 個百分點）", "期貨市場估明年 1 月再升息機率略高於五成，4 月前可能再升一次"],
+      watch: "升息路徑線索在經濟預測、聲明措詞與是否有異議票，點陣圖將牽動美債與台股資金面。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9930609",
+      time: "2026-12-09 21:28"
+    },
+    {
+      tag: "利率",
+      title: "利率期貨押注全球主要央行 2029 年前難降息",
+      points: ["利率期貨顯示美、英 2029 年中利率約 4.5%；歐元區近 3%（現 2.5%）、日銀達 2%（現 1.25%）", "IMF 預測美英歐 2027 年通膨將連續第 7 年高於央行目標，為 1999 年以來最長", "ECB 預估下週升息至 2.75%；多數經濟學家仍預期明年起轉向寬鬆，與市場看法分歧"],
+      watch: "市場與經濟學家對利率路徑分歧大，AI 交易若反轉可能成為政策轉向的關鍵變數。",
+      source: "經濟日報（金融時報）",
+      url: "https://money.udn.com/money/story/5599/9930594",
+      time: "2026-12-09 21:18"
+    },
+    {
+      tag: "期貨",
+      title: "Fed 決策前台指期夜盤翻紅，21 點約 38,922 點、漲 298 點",
+      points: ["夜盤以 38,669 點開出，一度下探 38,527 點、跌 97 點", "21 點約 38,922 點、漲 298 點；電子期約漲 0.90%、半導體期約跌 0.30%、中型 100 期約漲 1.18%", "技術面上檔看 12/7 缺口 40,456～40,937 點，下檔支撐 11/25 低點 36,681 點"],
+      watch: "凌晨 Fed 決策、博通財報與輝達補交 10-Q 期限三事件疊加，夜盤波動可能放大。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/11112/9930582",
+      time: "2026-12-09 21:10"
+    },
+    {
+      tag: "大盤",
+      title: "10 日權值股除息，加權指數估減少約 55.62 點",
+      points: ["10 日計 2 檔指數採樣股除息，指數估減少約 55.62 點", "其中最大權值股發行市值減少約 1,815 億元，約占 55.53 點", "除息不調整指數基值，市值減少直接反映在加權指數"],
+      watch: "開盤指數漲跌需扣除除息點數判讀，台指期價差也會隨之調整。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9930476",
+      time: "2026-12-09 20:14"
+    },
+    {
+      tag: "產業",
+      title: "彭博上調 2027 年全球 AI 伺服器銷售預測 9.5% 至 1.08 兆美元，2028 後轉保守",
+      points: ["2027 年全球 AI 伺服器銷售額預測上調 9.5% 至 1.08 兆美元；美系大型雲端業者上修 5%、新雲端業者上修 22.8%", "2028–2030 年全球預測下調 13.9%，美系大型雲端業者採購額下修 12.7%", "台灣四大伺服器代工廠 2028 年營收成長估放緩，但仍維持二位數"],
+      watch: "短期訂單能見度高，但電力、建廠許可與新雲端融資是 2028 年後的主要風險。",
+      source: "經濟日報（彭博）",
+      url: "https://money.udn.com/money/story/5612/9930445",
+      time: "2026-12-09 19:54"
+    },
+    {
+      tag: "國際",
+      title: "花旗下調 2027 年 KOSPI 目標至 7,500 點，加入華爾街下修韓股行列",
+      points: ["花旗預估 KOSPI 明年達 7,500 點，先前 2026 年目標為 10,000 點", "下修主因為對 AI 交易前景存疑，盈利成長不確定"],
+      watch: "韓股與台股同屬 AI 硬體權重市場，外資對亞洲科技股配置態度值得對照。",
+      source: "經濟日報（彭博）",
+      url: "https://money.udn.com/money/story/5599/9929047",
+      time: "2026-12-09 19:40"
+    },
+    {
+      tag: "產業",
+      title: "SEMI：半導體設備銷售估連 5 年創高，2028 年達 2,790 億美元",
+      points: ["2026 年晶圓廠設備銷售估增 34.1% 至 1,567 億美元（年中估 1,439 億美元）；2027 年增 32%、2028 年達 2,396 億美元", "2026 年測試設備估增 50.8% 至 177 億美元、封裝設備增 25.8% 至 77 億美元", "2026 年 DRAM 設備估增 65% 至 461 億美元、NAND 設備增 56.3% 至 166 億美元"],
+      watch: "記憶體與後段測試封裝是成長最快的區塊，設備景氣上修有利相關供應鏈接單。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9930408",
+      time: "2026-12-09 19:36"
+    },
+    {
+      tag: "經濟",
+      title: "中國 11 月 CPI 降至 0.6%、PPI 仍高",
+      points: ["中國 11 月 CPI 降至 0.6%（依標題整理）", "PPI 仍處高檔（依標題整理，未見具體數字）", "同日美債殖利率走高，亞洲股市普遍回檔（依標題整理）"],
+      watch: "中國消費端物價偏弱、生產端偏強，內需復甦力道仍待觀察。",
+      source: "CMoney（Google News）",
+      url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNm5YSlRTenpmQjJYUzBTT1hWTGJYZnpVUGJ0aXRQbThkYWt6RGJkeWREMWVCYkFkbG00d0tZUk04dkpreEEteV9fQ0Q4Mmo1Z1VGcFd0XzNYNjBtQlloVnFRc3FwbThIY25mcHNRYW5lS0ZkbVlOMUpkWDdoeWRXQmNXOFJ3Nmo0aHB6MWdn?oc=5",
+      time: "2026-12-09 16:34"
+    },
+    {
+      tag: "大盤",
+      title: "台股收跌 343 點至 38,633 點，12 月台指期跌 410 點",
+      points: ["加權指數收 38,633.29 點、跌 343.52 點，成交 5,395.33 億元", "12 月台指期收 38,633 點、跌 410 點，成交 5 萬 9,397 口，逆價差 0.29 點", "金融期跌 50.4 點、電子期跌 10.35 點；費半期跌 284.5 點"],
+      watch: "量能縮至 5,400 億元附近，Fed 決策前觀望濃，金融期跌幅相對較大。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/11112/9929645",
+      time: "2026-12-09 14:21"
+    },
     {
       tag: "制度",
       title: "千金股升降單位縮為 1 元、零股撮合 1 秒，金管會：準備好可早於明年 7 月上路",
