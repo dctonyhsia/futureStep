@@ -2,8 +2,98 @@
 // 每則：tag 分類、title 標題、points 數字重點（條列）、watch 觀察重點、source 來源、url 原文
 // 數字會自動加粗顯示。更新方式：替換這個檔案的內容即可。
 window.NEWS_DATA = {
-  updated: "2026-12-09 06:20",
+  updated: "2026-12-09 12:15",
   items: [
+    {
+      tag: "制度",
+      title: "千金股升降單位縮為 1 元、零股撮合 1 秒，金管會：準備好可早於明年 7 月上路",
+      points: ["千金股升降單位由 5 元縮為 1 元、零股撮合縮為每 1 秒一次，原訂明年 7 月上路，券商系統就緒可提前", "零股占大盤成交量 12/7 為 3.85%、12/8 降至 2.5%；零股與整股價差約 1.7%～2%", "第三波處置制度調整最快年底、最晚 1 月底公布；前次調整後處置股上市減 50%、上櫃減 35%"],
+      watch: "處置制度可能納入預收款券調整，將影響短線熱門股的交易熱度，留意細則。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9929134",
+      time: "2026-12-09 11:27"
+    },
+    {
+      tag: "產業",
+      title: "研調：台系 IC 設計 Q4 營收估 147.8 億美元、年增 37.8%，明年估增 45.9%",
+      points: ["Q3 合計營收 140 億美元、年增近 3 成；Q4 估 147.8 億美元、年增 37.8%", "2026 全年估年增 21.2%、2027 年估年增 45.9%，AI ASIC 與企業級 SSD 控制晶片為主要動能", "顯示驅動 IC Q4 估季減 8.8%，與資料中心供應鏈成長差距擴大"],
+      watch: "成長集中在 AI 資料中心相關，消費性 IC 落後，產業內部分化持續。",
+      source: "經濟日報（DIGITIMES 研究）",
+      url: "https://money.udn.com/money/story/5612/9929105",
+      time: "2026-12-09 11:21"
+    },
+    {
+      tag: "制度",
+      title: "美股 23 小時交易上路，金管會：台股無社會共識不跟進、盯 6 檔 ADR 連動",
+      points: ["那斯達克、NYSE Arca 推出週一至週五每天 23 小時交易，夜盤僅限價交易", "台股有 6 檔在美掛牌 ADR（5 檔在那斯達克），金管會密切關注與台股盤中連動", "證期局將要求投信發行海外 ETF 須訂定因應措施；台股無 ATS 架構，暫不延長交易"],
+      watch: "美股夜盤與台股交易時段重疊，ADR 即時報價可能成為台股權值股的盤中參考。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9929099",
+      time: "2026-12-09 11:18"
+    },
+    {
+      tag: "大盤",
+      title: "Fed 決策前觀望，台股午盤跌逾 400 點、盤中低點 38,496（盤中）",
+      points: ["盤中最低 38,496.53 點、下挫逾 480 點；10:50 報 38,575.37 點，跌 401.44 點（1.03%）", "10:50 成交值 3,003.14 億元；電子類股跌 1.07%、金融類股跌 1.38%，櫃買指數跌 0.86%", "半導體權值股走弱壓抑指數，資金轉進塑膠族群，塑膠指數盤中漲逾 1%"],
+      watch: "以上為盤中數字，以 13:30 收盤為準；Fed 決議前電子、金融權值股賣壓是主要壓力。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9929078",
+      time: "2026-12-09 11:13"
+    },
+    {
+      tag: "晶片",
+      title: "美 3 項對中晶片管制法案納入國防授權法案，國會擬數日內通過",
+      points: ["AI 監督法案：至少 18 個月禁止 Blackwell 等級晶片售往中國等受關切國家，並防堵遠端使用海外資料中心", "對等管制法案：限制半導體設備銷中，維修受管制設備也須取得美方許可", "晶片安全法案：出口先進晶片須具位置追蹤或庫存監控機制"],
+      watch: "若 NDAA 年底前過關即同步立法，留意 AI 伺服器與半導體設備供應鏈的出貨節奏。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9929075",
+      time: "2026-12-09 11:12"
+    },
+    {
+      tag: "期貨",
+      title: "台指期早盤跌勢擴大，週小台 10:45 報 38,510 點、跌 526 點（盤中）",
+      points: ["12 月台指期開盤跌 163 點，報 38,880 點", "10:45 週小台指期（W2）報 38,510 點、跌 526 點", "依標題整理，以上為盤中數字"],
+      watch: "Fed 決議前多方保守，留意午盤後是否守住 38,500 點附近。",
+      source: "Google News",
+      url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMXRNbjR0dWRuenNKM2lZWTFZbDVJYXZlRjlNcWZJSG1FSnNjZjI3QzNDQW1HS3pudFF1a24xMW5Qam1VLURlbHlSOTVNVjJrSGhBNnpPOWhCRnlfbU9mTVhNWXVoUXBwY0RCdnhsclpfaXdEYXYydUo3WDRWOFkyajVrSTRfYnFw?oc=5",
+      time: "2026-12-09 10:51"
+    },
+    {
+      tag: "晶片",
+      title: "美列東南亞 4 國為高轉運風險，經長：晶片出貨可能稍延但仍正常",
+      points: ["美方將印尼、馬來西亞、新加坡、泰國列為高轉運風險國家，出口先進晶片須審查", "經長龔明鑫：審查可能使出貨時間稍微延遲，目前仍可正常出貨", "經濟部持續觀察延遲是否造成較大影響"],
+      watch: "留意審查時程是否拉長，影響 AI 伺服器供應鏈的出貨與營收認列時點。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9928927",
+      time: "2026-12-09 10:30"
+    },
+    {
+      tag: "利率",
+      title: "Fed 決策前夕川普再喊降息，市場預期本週升 1 碼至 4%～4.25%",
+      points: ["目前政策利率 3.75%～4%，市場預期升息 1 碼至 4%～4.25%", "Fed 偏好的通膨指標 10 月升至 3.8%、2023 年來最高；美 Q3 經濟成長年率 4.3%", "彭博調查：經濟學家預期未來 4 個月至少升息 2 次（含本週）"],
+      watch: "決議於台灣時間週四凌晨公布，留意利率預測與政治施壓對美元、美債殖利率的影響。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9928773",
+      time: "2026-12-09 09:46"
+    },
+    {
+      tag: "央行",
+      title: "紐西蘭央行升息 1 碼至 3%，年內第 3 度升息並預告可能續緊縮",
+      points: ["官方現金利率升 1 碼至 3%，符合彭博調查 23 位經濟學家中 22 位預期", "央行預測顯示 2027 年初仍可能再升息；6 名委員一致同意", "紐元盤中升 0.61% 至 0.5445 美元"],
+      watch: "與本週 Fed、加拿大央行決策接力，全球升息循環尚未結束。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9928747",
+      time: "2026-12-09 09:36"
+    },
+    {
+      tag: "債市",
+      title: "Fed 升息 1 碼懸念低，美 10 年債殖利率突破 5%",
+      points: ["美 10 年期公債殖利率突破 5%", "市場普遍預期 Fed 本週升息 1 碼", "依標題整理"],
+      watch: "長債殖利率站上 5% 對高評價科技股評價形成壓力。",
+      source: "Google News",
+      url: "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmxjT3hnZ29XVzVndzkyaXo2bUdFRlFkOXh2ZE1EcmVaS1BGbWM5aWw4d1FtaC1oQ1NqTmtQODlmU3BqOC1zXzZTRWdoNXdxQzhuanpXU1RnOS0tMHNpeG9peUlNNVM3cm13bXd0elNIV3RpUklsSlR3dzltRnJfMXk5b3FUS0hnZ29MTUtJYlY5Zw?oc=5",
+      time: "2026-12-09 07:04"
+    },
     {
       tag: "原油",
       title: "波斯灣油輪遇襲但交投清淡，WTI 收 82.29 美元、布蘭特 90.75 美元",
