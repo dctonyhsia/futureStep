@@ -2,8 +2,89 @@
 // 每則：tag 分類、title 標題、points 數字重點（條列）、watch 觀察重點、source 來源、url 原文
 // 數字會自動加粗顯示。更新方式：替換這個檔案的內容即可。
 window.NEWS_DATA = {
-  updated: "2026-12-09 22:25",
+  updated: "2026-12-10 06:15",
   items: [
+    {
+      tag: "利率",
+      title: "Fed 升息後美 10 年債殖利率反跌至 4.93%，市場已提前定價",
+      points: ["聯準會升息 25 個基點（依標題整理）", "美 10 年期公債殖利率反跌至 4.93%（依標題整理）"],
+      watch: "利多出盡式回落能否延續，留意今晚美國 11 月 CPI 對長債的影響。",
+      source: "CMoney（Google 新聞）",
+      url: "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWEJYU1gweUFoOThxa1gtczdnQ0lQSHRrazZBN1Bod1diQlFuOTRpaEl0WjFyaUpyQ2N2N05fSm9LdkZqZDZwa1ZPMzdPTm5xZ2pMbHZyOGU5aFozZzFRSk5sYmNEbW16bVZ4YVhTb2dDTnN5Y3dhMXlIREpWeUFjNnNISlhqVEt2U3RvTXZzNmU?oc=5",
+      time: "2026-12-10 05:32"
+    },
+    {
+      tag: "期貨",
+      title: "Fed 決策後台指期夜盤收 39,695 點、大漲 1,071 點",
+      points: ["台指期夜盤收 39,695 點、漲 1,071 點；小台收 39,704 點、漲 1,080 點", "電子期收 2,449.15 點、漲 51 點；半導體 30 期收 13,066 點、漲 223 點", "費半期貨收 9,125 點、漲 328.5 點；那斯達克 100 期貨收 26,929 點、漲 432 點"],
+      watch: "夜盤已反映 Fed 結果，日盤另需扣除權值股除息約 55 點，留意跳空後量能是否回溫。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/11112/9930986",
+      time: "2026-12-10 05:17"
+    },
+    {
+      tag: "經濟",
+      title: "11 月出口 927.3 億美元、年增 44.8%，連 37 紅、歷年單月次高",
+      points: ["11 月出口 927.3 億美元，年增 44.8%，連續 37 個月正成長", "財政部預期今年出口將破 9,000 億美元、進口破 7,000 億美元"],
+      watch: "AI 帶動出口動能仍強，可對照明年出口基期墊高後的成長放緩幅度。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9930978",
+      time: "2026-12-10 04:50"
+    },
+    {
+      tag: "能源",
+      title: "經長：核三自主安檢需 18 個月至 2 年，核二再運轉計畫年底前提出",
+      points: ["核安會已通過核三再運轉計畫，台電自主安全檢查預計 18 個月至 2 年完成", "核二廠燃料棒正移出，再運轉計畫預計今年底前提出"],
+      watch: "核電重啟時程牽動中長期電價與產業用電穩定，進度仍待後續審查。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9930978",
+      time: "2026-12-10 04:50"
+    },
+    {
+      tag: "大盤",
+      title: "台股 3 天累跌 2,330 點、量縮觀望，外資連 4 賣、9 日賣超 357.3 億元",
+      points: ["本週以來 3 個交易日累計下跌 2,330 點", "9 日外資賣超 357.3 億元、連 4 賣；三大法人合計賣超 353.3 億元；八大公股行庫買超 119.7 億元", "分析師看上檔 40,456～40,937 點缺口壓力、下檔 36,681 點支撐"],
+      watch: "今日 Fed、輝達動向、美國 CPI 同日登場，量能能否回到 7,000～8,000 億元是止穩關鍵。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9930822",
+      time: "2026-12-10 04:19"
+    },
+    {
+      tag: "美債",
+      title: "外資持有美債比率降至 32%，創 30 年新低",
+      points: ["外資持有美國公債比率降至 32%，為 30 年新低（依標題整理）", "報導指全球資金有「棄債買股」趨勢（依標題整理）"],
+      watch: "海外買盤減弱可能使美債殖利率對供給更敏感，留意標售結果。",
+      source: "Yahoo 股市（Google 新聞）",
+      url: "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNbDh6TldKd1Qzbk0tY3lkSVJJRlphdzhySVVQdkRELTBXaWljYnV0MUxGeGxrT092R0F3LTZTd0RQYlRhc2RrU2JuMnJCNUlfZ2FieEVta043bzZFSWI1cXZVcTBJMl84aGFBNWRWd3o2bHJTN3JFV0R6czdETTBTX29sWG4zWWk3bk5DQ1pYQXA1SE4tRkQ2UXo5NDQxdzZqU3JHRnVIN3RRTThHVGFCOFJHbXFUTHdIa0w4aWYwZEgtdDJ2aW8zcDVqWG9qVkhmMWduaEhmYXR2MDRaeE5iaGk3am03dVZ1ZHdIQW5JZkJrd01uYTNLSE9maUZVVS1xNlExVmU5Wkwwa0wwRUt0SXdBa3ExUzBPV1FPMmpwalM3NHRCNVFiWFRkZDlidUF0UEtFaTg3M0hpOHdfRFk1V284akcwYmlMNDR3dXJwdTRZU2JwZkVNWnlWb242NW43M3pjLUZOZUxzRzQ?oc=5",
+      time: "2026-12-10 04:14"
+    },
+    {
+      tag: "利率",
+      title: "Fed 全票升息 1 碼至 4%～4.25%，點陣圖示明年再升 2 碼",
+      points: ["FOMC 全票通過升息 1 碼，利率區間 4%～4.25%（依標題整理）", "點陣圖顯示明年利率中位數 4.6%，暗示 2027 年再升 2 碼（依標題整理）", "聲明指通膨仍然偏高，川普同時喊話要求低利率（依標題整理）"],
+      watch: "升息幅度符合預期，市場焦點轉向明年升息次數與後續通膨數據。",
+      source: "動區動趨（Google 新聞）",
+      url: "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMy1JQWRVcVV3OVQ0aDhkTXZ5RXVDM0FIU1N5VG1DMEw3VFRxdEVuNFVLeGM1Qk5fa2prVE1mVm8xbHNKb1pZeGtkM1VnOXRVOUZCSUxFdlgtZUFMUUJEUXRyejVqUHFFSnBDV1JmTzNsN25iY2docklUZ0Myd085aTFYeXRwUQ?oc=5",
+      time: "2026-12-10 03:10"
+    },
+    {
+      tag: "產業",
+      title: "研究機構示警記憶體價格一年內觸頂，11 月 NAND 均價跌約 8%",
+      points: ["DRAMeXchange：11 月基準 NAND 平均價格下跌約 8%，標準記憶體合約價為近兩年首見下跌", "TrendForce 預估明年 Q1 NAND 合約價較本季持平至下跌 5%", "法國巴黎銀行把記憶體供需平衡時點由 2028 年中提前至 2027 年中"],
+      watch: "記憶體報價轉弱若擴及 DRAM，將影響半導體族群評價與出口動能。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9930728",
+      time: "2026-12-10 03:02"
+    },
+    {
+      tag: "期貨",
+      title: "外資台指期淨空單增至 97,463 口，期貨商：化解賣壓前維持震盪",
+      points: ["9 日台指期跌 410 點收 38,633 點，逆價差 0.29 點", "外資淨空單增加 378 口至 97,463 口；特定法人淨多單減少 1,836 口至 13,942 口", "12 月第二週結算買權最大 OI 在 40,800 點、賣權在 38,000 點"],
+      watch: "週選結算區間 38,000～40,800 點，可觀察夜盤大漲後外資空單是否回補。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/11112/9930622",
+      time: "2026-12-09 23:26"
+    },
     {
       tag: "匯率",
       title: "美元指數創 19 個月新高，市場上調 Fed 升息路徑預期",
