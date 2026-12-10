@@ -2,8 +2,143 @@
 // 每則：tag 分類、title 標題、points 數字重點（條列）、watch 觀察重點、source 來源、url 原文
 // 數字會自動加粗顯示。更新方式：替換這個檔案的內容即可。
 window.NEWS_DATA = {
-  updated: "2026-12-10 12:15",
+  updated: "2026-12-10 22:10",
   items: [
+    {
+      tag: "期貨",
+      title: "美國 11 月 CPI 年增 3.7%、月減 0.1% 符合預期，台指期夜盤由紅翻黑",
+      points: ["11 月 CPI 年增 3.7%、月減 0.1%，皆符合市場預期", "台指期夜盤 39,017 點開高，最高 39,433 點、最低 38,615 點", "21:50 報 38,870 點、跌 98 點（0.2%），在 5 日線附近震盪"],
+      watch: "通膨數據未出意外，夜盤仍受 5 日均線反壓，短線偏區間整理，留意權值股能否止穩帶量收復均線。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/11112/9933094",
+      time: "2026-12-10 21:54"
+    },
+    {
+      tag: "金控",
+      title: "金管會首度就行員收回扣開罰，15 家銀行合計罰 3,800 萬元",
+      points: ["15 家銀行、65 名行員涉轉介房貸客戶給地政士收取酬金", "4 家銀行各罰 400 萬元、11 家各罰 200 萬元，合計 3,800 萬元", "最長個案收取回扣達 8 年 9 個月，每人每次約 1,000 元至數千元"],
+      watch: "金管會要求強化行員異常行為與外部協力人員往來內控，金融業合規成本與裁罰風險持續受關注。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9932991",
+      time: "2026-12-10 20:45"
+    },
+    {
+      tag: "利率",
+      title: "景順 2027 展望：Fed 這波升息可能已到尾聲，看好非 AI 類股與短天期投資級債",
+      points: ["Fed 9 日升息 1 碼（0.25 個百分點），點陣圖預期明年再升息 2 次", "景順認為油價衝擊減弱、通膨趨緩，本次可能是這波最後一次升息", "債券看好 1～3 年投資等級債、新興市場當地貨幣債；新興市場偏好台、韓、陸、印"],
+      watch: "外資機構對升息終點看法與 Fed 點陣圖出現分歧，後續通膨與油價數據是驗證關鍵。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9932971",
+      time: "2026-12-10 20:36"
+    },
+    {
+      tag: "利率",
+      title: "Fed 主席華許預告 2027 年調整溝通方式，利率點狀圖恐走入歷史",
+      points: ["12 月決策升息 1 碼，點狀圖暗示明年至少再升息 2 碼", "華許：預計 2027 年溝通方式將改變，調整前會事先通知", "華許 5 月上任以來未提交個人利率預測"],
+      watch: "若取消點狀圖與經濟預測（SEP），市場判讀利率路徑的難度上升，利率期貨與美債波動可能放大。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9932954",
+      time: "2026-12-10 20:31"
+    },
+    {
+      tag: "焦點",
+      title: "傳東京證交所擬延長交易時間，明年成立小組研議盤前盤後交易",
+      points: ["目前交易時間 9:00～15:30，中午休市 1 小時", "若實施，將是東證成立以來第 5 次延長交易時間", "美國紐約證交所、那斯達克已啟動 23 小時交易，南韓擬明年實施 12 小時交易"],
+      watch: "亞洲交易所陸續跟進延長時段，台股是否跟進仍待政策共識，跨市場連動時段將拉長。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9932897",
+      time: "2026-12-10 20:05"
+    },
+    {
+      tag: "利率",
+      title: "瑞士央行連續第 6 次維持零利率不變，對通膨風險更警惕",
+      points: ["政策利率維持在 0%", "連續第 6 次季度會議按兵不動", "暫緩升息，但更關注通膨風險"],
+      watch: "Fed 升息、瑞士央行按兵不動，主要央行政策分歧擴大，留意瑞郎與美元走勢。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9932599",
+      time: "2026-12-10 19:51"
+    },
+    {
+      tag: "關稅",
+      title: "越南已完成與美國對等貿易協定談判，蘇林 12～15 日訪美可望宣布",
+      points: ["越南國家主席蘇林 12～15 日訪美出席 G20，預期會晤川普", "越南總理 9 日表示已完成對等貿易協定（ART）談判", "今年第 3 度訪美；雙方合作延伸至半導體、AI、核能"],
+      watch: "越美協定內容（稅率與原產地規則）將影響在越南布局的台商出口成本，宣布細節值得追蹤。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9932854",
+      time: "2026-12-10 19:36"
+    },
+    {
+      tag: "產業",
+      title: "Counterpoint：中國先進 AI 晶片瓶頸轉向製造端，供應短缺估延續至 2028 年底",
+      points: ["受 EUV 與先進 DUV 出口管制，中國需靠多重圖案化，良率降、成本升", "長鑫 HBM3 仍在試產、8 層堆疊；國際大廠已邁向 12～16 層 HBM4", "若完全依賴本土設備與代工，AI 模型開發可能落後美國 1～2 年"],
+      watch: "中國先進製程與 HBM 產能受限延續，全球 AI 算力供應仍集中在既有供應鏈，管制政策變化是主要變數。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9932808",
+      time: "2026-12-10 19:10"
+    },
+    {
+      tag: "能源",
+      title: "中經院 RE100 年報：企業綠電採購量 10 年增至近 9 倍，每度約 5.6～6 元",
+      points: ["綠電採購量估由 2026 年約 46.9 億度增至 2035 年約 421.5 億度", "台灣 RE100 會員逾 170 家、用電占全台 12.8%，符合標準綠電僅約 6%", "2035 年綠電價格區間每度 5.581～5.974 元，半導體業為最大買方"],
+      watch: "AI 用電增加、綠電供給缺口大，綠電價格與長約機制將影響電子業成本與供應鏈評比。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9932799",
+      time: "2026-12-10 19:09"
+    },
+    {
+      tag: "匯率",
+      title: "新台幣收 33.008 元、小升 0.8 分，股匯尾盤翻紅",
+      points: ["新台幣收盤 33.008 元，升值 0.8 分（依標題整理）", "外資連 5 日賣超台股（依標題整理）"],
+      watch: "Fed 升息後美元偏強，外資續賣下新台幣仍在 33 元附近整理，留意外資匯出力道。",
+      source: "Yahoo股市",
+      url: "https://news.google.com/rss/articles/CBMingJBVV95cUxPc21oRUZ5OVNQdk9KNVAtRzFUbE9GcElNNlFoam1IR0dfNVBrRmRPRG1keDdpMnE2RGRma3dabUZ4MWVZblFVQnhrOHlYaTNhLW5OREs5cF9RdXJqbGpydGxRaWVqZEYzU0lleGxUR2xieWdPakhvVTA3ZmxsN2RiZHNtOFZNR1JfaDBYeGx1ZmFqZTNMcVlUM1VOemRxbjRfRVUwVXRjQ3FEYUh1dUhVR2VVem1MSHNiNVZfTmhUTmZBUXRLY214c2FuTWJGWU1XUURyc0toSTYxZDgwN014STRnYUR0RXkzNzIzNlJRa1RaSUtjOTZlMFMzdmpDcDlCS2dZYXFaSkZybWIxa2ROenh5RWRZbF9QSWEzTjR3?oc=5",
+      time: "2026-12-10 18:16"
+    },
+    {
+      tag: "經濟",
+      title: "第 3 季製造業投資年增 56%、營收年增 36%，半導體與伺服器供應鏈帶動",
+      points: ["第 3 季製造業投資年增 56%（依標題整理）", "第 3 季製造業營收年增 36%（依標題整理）", "主要動能來自半導體、伺服器供應鏈（依標題整理）"],
+      watch: "資本支出與營收同步高成長，反映 AI 投資仍是內需投資主軸，但成長集中於科技供應鏈。",
+      source: "經濟日報",
+      url: "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aaHRXalFVeDN4MTl4TFZ5SFRpTTFEendmclJMZk5weFlZVkxOVl9DODI3QWdLbWQ5REJUUVVyZ2k5OEhFWmxPUnRKYndDRnUtdWN6UlZUbk9JQ0HSAWBBVV95cUxONFVlbVJwRzNZcXRWTHRfSVlka01BS21GdUhNVWFabVU5akFjdU1ma3FfV0psRF9uNU0za3hMSmFnSzlKc05MMkhkWVhlMFc5OS1ueE9kbnloWmQ2cWFaQUI?oc=5",
+      time: "2026-12-10 17:24"
+    },
+    {
+      tag: "外資",
+      title: "外資賣超 82.98 億元、連 5 賣累計 1,209 億元，台指期空單再破 10 萬口",
+      points: ["外資賣超 82.98 億元，連 5 日累計賣超約 1,209 億元（依標題整理）", "三大法人合計賣超 74.92 億元（依標題整理）", "外資台指期淨空單重返 10 萬口以上（依標題整理）"],
+      watch: "現貨賣壓較前幾日收斂，但期貨空單再度擴大，外資避險部位未鬆動前指數上檔仍有壓力。",
+      source: "鉅亨網",
+      url: "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WMHBISjVEcDdZZFZJa2ozelJhQk5zS3M2VlN0Y1d5THNCemZTWE1TRUZnOU54SGFKdS1GdW9qMWRXeXVWQ2pCNUJKTWFBZUU?oc=5",
+      time: "2026-12-10 15:00"
+    },
+    {
+      tag: "產業",
+      title: "AI 熱潮改寫美墨貿易，美國自墨西哥進口電腦伺服器突破千億美元",
+      points: ["美國自墨西哥進口電腦伺服器金額突破 1,000 億美元（依標題整理）"],
+      watch: "北美 AI 伺服器組裝重心移往墨西哥，美墨貿易與關稅政策對伺服器供應鏈影響加大。",
+      source: "商傳媒",
+      url: "https://news.google.com/rss/articles/CBMilwNBVV95cUxNbldSSENZQmd4Q19raEx3SG1Kb08wcXY3bV9RQnJyZk1PWWpSVUwtSUVDNXJ2MERSY2RwOE1NZy1tZlozajFXelhzYzhoeXRaTlBHQ3lRcXo3MU5ZZnR4S1Z3OGZWSUlhSlNSR3BuS0Y1YlRjVzY4YV9lMnNudmFmWE9ldzQ3T3BaN0hjYlBMNUNFWmtGTG84RkQtdm5UQU9VWDFuQlhZb0JtSXI2Z0lFb052UUpNYWVWNE1qYTYzbDdUYWVrNHRNeXJkeWZHVHhzRzhMOWh2bmVQWUdlTmhRUGZKV3d1VmhCS0RabWtiM1U4Q2h4c0o3dkt6U1piZ1pic0RiWGRrTkVWQ0dlVHo4Q05FRHpHYVlQSmswUF8ybXNJc0xPaHc5QTAzOWdVaEJES251UFp6T01QVl9iVTBYT192S3dUYTdtTGdWMkRDTUlRZnVUY25MMnd2QXYwRTk2NzlnUVR0SUQxYUtfbGpVSlg5ZmlaY1hmcWw2eFFqUEdqWS1DQURwZWNqdkR5ckpUNTM5WlVSdw?oc=5",
+      time: "2026-12-10 14:22"
+    },
+    {
+      tag: "期貨",
+      title: "12 月電子期漲 22.2 點、金融期漲 28.8 點，金融期逆價差 12.86 點",
+      points: ["12 月電子期收 2,420.35 點、漲 22.2 點，正價差 14.11 點", "12 月金融期收 3,062 點、漲 28.8 點，逆價差 12.86 點", "金融現貨收 3,074.86 點、漲 28.96 點"],
+      watch: "電子、金融期同步上漲但成交口數偏少，類股期貨主要反映現貨走勢。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/11112/9932137",
+      time: "2026-12-10 14:21"
+    },
+    {
+      tag: "大盤",
+      title: "台股收漲 246.83 點至 38,880 點，12 月台指期漲 306 點、正價差 49.88 點",
+      points: ["加權指數收 38,880.12 點、漲 246.83 點，成交 5,825.1 億元", "12 月台指期收 38,930 點、漲 306 點，成交 58,646 口", "明年 1 月台指期收 39,080 點、漲 322 點"],
+      watch: "Fed 決策落地後指數收紅但未站回 39,000 點，期貨轉正價差，留意外資期貨空單變化。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/11112/9932110",
+      time: "2026-12-10 14:12"
+    },
     {
       tag: "大盤",
       title: "台股午盤：早盤衝上 39,601 點後回落逾 740 點，盤中漲約 224 點（盤中）",
@@ -768,141 +903,6 @@ window.NEWS_DATA = {
       source: "經濟日報",
       url: "https://money.udn.com/money/story/10871/9925870",
       time: "2026-12-08 01:03"
-    },
-    {
-      tag: "能源",
-      title: "原油供給過剩疑慮壓過地緣風險，本週看 Fed 與 CPI",
-      points: ["美國原油產量每日 1,409 萬桶，連續 6 週創新高；EIA 原油庫存增 330 萬桶", "IEA：10 月全球原油庫存每日增加 170 萬桶，開戰以來首度供過於求；麥格理估 2027 年每日過剩約 300 萬桶", "荷莫茲海峽通行量約戰前 53%，但波灣 11 月出口仍維持戰前八成以上"],
-      watch: "油價在供給過剩與中東地緣風險間拉鋸，Fed 偏鷹、美元走強恐壓抑油價。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/11113/9925712",
-      time: "2026-12-07 23:22"
-    },
-    {
-      tag: "匯率",
-      title: "高市早苗：日美將就日圓貶勢密切協調",
-      points: ["日美曾於 7/31 罕見聯手買進日圓干預匯市", "日本財務省 8/3 聲明：必要時將再度聯手干預", "高市表示日圓走貶推升進口成本與消費端通膨"],
-      watch: "日圓接近干預敏感區，若再度出手，日圓急升可能引發套利交易平倉波動。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5599/9925803",
-      time: "2026-12-07 21:45"
-    },
-    {
-      tag: "利率",
-      title: "歐洲央行官員 Moulin：12 月「可能有必要」升息",
-      points: ["依導言整理：歐洲央行管委 Moulin 表示 12 月會議可能需要調高政策利率", "同時表示通膨可能迅速回落，因應上將保持審慎"],
-      watch: "Fed、日銀、歐洲央行同步偏鷹，全球利率上行壓力對股市評價不利。",
-      source: "經濟日報（彭博）",
-      url: "https://money.udn.com/money/story/5599/9924733",
-      time: "2026-12-07 21:37"
-    },
-    {
-      tag: "國防",
-      title: "SIPRI：全球百大軍火商 2025 年銷售額 7,660 億美元創新高",
-      points: ["百大軍火商銷售額年增 7.7%，受烏克蘭與中東衝突推升", "AI 企業首度擠進百大，軍用 AI 業務成長幅度最大", "軍事 AI 與自主武器需求增加，傳統軍火商加速自建或合作"],
-      watch: "地緣衝突延續，國防支出與軍用 AI 成為中長期產業趨勢。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5599/9925762",
-      time: "2026-12-07 20:45"
-    },
-    {
-      tag: "期貨",
-      title: "台指期夜盤失守年線，39,000 點附近多空拉鋸",
-      points: ["夜盤以 39,041 點開出，截至 20:10 報 39,057 點、漲 146 點；高點 39,391、低點 38,978", "外資台指期淨空單增加、現貨轉賣超，微台指散戶多空比同步上升", "依標題整理：其後小彈翻黑，失守 39,000 點"],
-      watch: "外資空單續增、散戶偏多，籌碼結構偏弱，明日開盤留意期現貨價差能否收斂。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/11112/9925713",
-      time: "2026-12-07 20:14"
-    },
-    {
-      tag: "外資",
-      title: "外資 12 月首週回補亞股，台股淨買超 10.9 億美元、10 週來首見",
-      points: ["截至 12/4 當週：南韓獲外資淨買超 38.8 億美元、印度 13.7 億美元、台股 10.9 億美元", "單週漲幅：南韓 6.6%、台股 4.2%", "今年來外資仍賣超南韓 1,493.4 億美元、台股 1,008.3 億美元"],
-      watch: "資金短暫回流後今日再遇輝達利空，能否延續須看本週 FOMC 結果。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5607/9925671",
-      time: "2026-12-07 19:57"
-    },
-    {
-      tag: "大盤",
-      title: "台股 11 月有交易戶數 683 萬戶，創歷史次高",
-      points: ["11 月有交易戶數 683.66 萬戶，月增約 54.44 萬戶，連 3 月成長", "外資成交比重升至 41.88%，自然人降至 45.11%", "當沖占比升至 43.08%，ETF 成交占比升至 13.69%"],
-      watch: "散戶愈跌愈買、當沖比重偏高，市場震盪時籌碼穩定度較低。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5607/9925628",
-      time: "2026-12-07 19:37"
-    },
-    {
-      tag: "外資",
-      title: "外資現貨賣超 107 億元，台指期淨空單減 6,608 口、跌破 10 萬口",
-      points: ["依標題整理：外資今日賣超 107 億元，連 2 日賣超", "依標題整理：台指期淨空單反減 6,608 口，降至 10 萬口以下", "三大法人合計賣超 207.31 億元（依標題整理）"],
-      watch: "大盤重挫但外資賣超金額不大、期貨空單反減，賣壓來源與明日續航待觀察。",
-      source: "UDN、鉅亨網（Google News）",
-      url: "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83NXNneXU5SDg0YTJ1WkkxMnlSQ3M0ZHZoWVRGX3JmZEdvekczSG1qSDBGdDlMSFYxMG1Sd3hPTnJYVkc1NXAwc0ZpMDlTbDg?oc=5",
-      time: "2026-12-07 18:41"
-    },
-    {
-      tag: "面板",
-      title: "集邦：12 月電視、顯示器、筆電面板報價全面持平",
-      points: ["第 4 季主要電視品牌面板採購量季減幅擴大至 7%～8%", "顯示器面板第 4 季需求季減約 9.6%，筆電面板拉貨可能季減約 25% 或更多", "電視用 SOC 載板吃緊，影響品牌拉貨意願"],
-      watch: "面板需求淡季疊加載板缺料，報價短期難漲，須看面板廠減產力道。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5612/9925543",
-      time: "2026-12-07 18:13"
-    },
-    {
-      tag: "大盤",
-      title: "台股重挫 2,077 點收 38,886 點，12 月台指期跌 1,795 點",
-      points: ["加權指數跌 2,077.18 點，收 38,886.28 點，成交 6,606.36 億元", "12 月台指期收 38,887 點、跌 1,795 點，成交 8 萬 76 口，正價差 0.72 點", "明年 1 月台指期收 39,029 點、跌 1,758 點"],
-      watch: "指數跌破 4 萬點與年線，量能放大，後續看 39,000 點附近能否止穩。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/11112/9924988",
-      time: "2026-12-07 14:12"
-    },
-    {
-      tag: "期貨",
-      title: "電子期跌 125.6 點、金融期跌 89 點，台幣黃金期逆勢漲 556 點",
-      points: ["12 月電子期收 2,419.4 點、跌 125.6 點；金融期收 3,075.8 點、跌 89 點", "中型 100 期跌 1,332 點、費半期貨跌 354.5 點至 9,203.5 點", "台幣黃金期收 15,124 點、漲 556 點；布蘭特原油期貨漲 27 點"],
-      watch: "科技類期貨領跌、避險商品走強，風險偏好明顯轉弱。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/11112/9924950",
-      time: "2026-12-07 14:02"
-    },
-    {
-      tag: "匯率",
-      title: "新台幣午盤暫收 32.992 元，盤中貶 1.1 分",
-      points: ["依標題整理：開盤 32.99 元、貶 0.9 分", "盤中 9:30 一度來到 33.024 元、貶 4.3 分，午盤暫收 32.992 元", "上週五收 32.981 元，全年累計貶 4.83%（依標題整理）"],
-      watch: "台股盤中重挫但匯價貶幅收斂，外資匯出力道是否擴大，留意下午收盤價。",
-      source: "富聯網（Google News）",
-      url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnBHc0g4aWJyUlA2RFlrVHA1N2ZlSTBtZjR5LXZuUEd5NmJQWWlqM0p4Rkxzd0w5cFQ4U2VnY1JhWW9FcmNZZnJBSENZTnNkTjdibkc5TjRIYmh2a3RsWk1tZ19CQXJUZHYxWlhfUWl5NjVoQUREbkUzR3p3c1hkLXRnLU5ZcGZI?oc=5",
-      time: "2026-12-07 12:01"
-    },
-    {
-      tag: "原油",
-      title: "中東襲擊升溫，布蘭特油價連跌 2 日後反彈逼近 93 美元",
-      points: ["布蘭特前 2 日累跌近 4% 後回升近 93 美元，西德州約 84 美元", "布蘭特 2 月期貨 11 月重挫近 20%；波灣出口估僅恢復戰前約 85%", "沙烏地連 3 個月調降 1 月亞洲官價，上週布蘭特未平倉量降至 2024 年來低點"],
-      watch: "年底交投清淡放大波動，地緣風險溢價與明年供給過剩預期拉鋸。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5599/9924717",
-      time: "2026-12-07 11:58"
-    },
-    {
-      tag: "航運",
-      title: "AI 出貨推升空運艙位吃緊，海運亞歐線運價承壓",
-      points: ["AI 伺服器、半導體出貨加上年末旺季，台灣、新加坡空運樞紐艙位持續緊張", "蘇伊士航線復航使亞歐有效運力增加，運價面臨壓力；跨太平洋年末需求仍有支撐", "美方新增 301 關稅涉 16 個經濟體，最快 2027 年 2 月生效；178 項對中關稅排除延至 2027/1/9"],
-      watch: "301 新關稅生效前可能出現提前拉貨，農曆年提前也會影響年初出貨節奏。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5612/9924651",
-      time: "2026-12-07 11:36"
-    },
-    {
-      tag: "期貨",
-      title: "12 月台指期午盤 39,391 點，跌 1,291 點",
-      points: ["依標題整理：11:30 報 39,391 點、跌 1,291 點，成交 48,963 口", "盤中 9:30 一度 39,177 點、跌 1,505 點，跌幅隨後收斂", "法人提醒 12/16 台指期結算前，Fed 決議、美國 CPI 等變數密集"],
-      watch: "現貨跌破 4 萬點與年線，期貨能否守住 39,000 點、價差變化是觀察重點。",
-      source: "富聯網（Google News）",
-      url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcEl6andPZnJQTE56UE14WnZlbnhVYi1HLWNMUkV5VERPazRyRU03Qks5TzAzcXpvb1FrbXhVbjY0LUZtMF9MTW5XSVoydldaczFsbWxWcDRlQ2NpWGZSZWlUS2pjaVVSb2Jfdmx2YzlDUTI3WU5WTUQzc0lDUS1KOXI5TS01ckpa?oc=5",
-      time: "2026-12-07 11:32"
     }
   ]
 };
