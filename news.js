@@ -2,8 +2,116 @@
 // 每則：tag 分類、title 標題、points 數字重點（條列）、watch 觀察重點、source 來源、url 原文
 // 數字會自動加粗顯示。更新方式：替換這個檔案的內容即可。
 window.NEWS_DATA = {
-  updated: "2026-12-14 23:25",
+  updated: "2026-12-15 06:12",
   items: [
+    {
+      tag: "國際",
+      title: "G20 峰會：川普力讚關稅政策，習近平稱處理貿易失衡應擴大合作",
+      points: ["川普：只要在美國設廠就不會被課關稅，並稱台積電亞利桑那投資為美國史上最大製造業投資", "習近平提 3 大主張，稱「保護主義保護不出新產業、新就業」", "川習 15 日晚宴為今年第 4 度會面；美中貿易休戰明年 1 月 10 日到期，川普預期可延長"],
+      watch: "休戰延長與否攸關關稅與稀土供應，晚宴後的表態將牽動美股期貨與台股電子權值",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9940266",
+      time: "2026-12-15 05:36"
+    },
+    {
+      tag: "期貨",
+      title: "12 月 14 日夜盤：台指期跌 474 點收 36,630 點，美股期貨同步走弱",
+      points: ["台指期夜盤收 36,630 點、跌 474 點；小台收 36,640 點、跌 464 點；電子期跌 15.75 點收 2,271.2 點", "道瓊期貨收 48,650 點、跌 653 點；那斯達克 100 期貨收 26,000 點、跌 365 點", "黃金 US 期跌 32.8 點收 3,678.7 點；台幣黃金期跌 219 點"],
+      watch: "夜盤回落至日盤收盤 37,066 點之下，周三結算前留意 36,500 點附近買權未平倉的支撐壓力轉換",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/11112/9940257",
+      time: "2026-12-15 05:19"
+    },
+    {
+      tag: "利率",
+      title: "美債長短期利差收窄，殖利率曲線創兩年最平",
+      points: ["依標題整理：美債長短期利差收窄", "殖利率曲線平坦程度為近兩年之最"],
+      watch: "曲線趨平通常反映升息預期壓短端、成長疑慮壓長端，留意對金融股利差與景氣預期的影響",
+      source: "Google 新聞",
+      url: "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10R29NV2RwQWtodHJjU1hDc00tYS0xSXZfdzhPSWkwUkpRQzdmeXZXN0NYTERKSTEwNlhFdkJWXzNVVHhQM3NjcWQ3b3ROUV9nRFFheF93?oc=5",
+      time: "2026-12-15 04:16"
+    },
+    {
+      tag: "金控",
+      title: "股市修正拖累，11 家金控 11 月獲利 209 億元、月減 37.4%",
+      points: ["截至 12/14 已有 11 家金控公布 11 月自結獲利，合計 209 億元、月減 37.4%", "累計前 11 月仍達 5,271.4 億元、年增 29.3%"],
+      watch: "月獲利降溫主因國內外股市修正，12 月股市走勢將決定全年獲利與明年配息預期",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9940244",
+      time: "2026-12-15 04:16"
+    },
+    {
+      tag: "經濟",
+      title: "彭博經濟研究：2027 年全球成長估降至 3.1%，列 AI 泡沫、台海等八大風險",
+      points: ["全球成長率由今年 3.3% 降至 3.1%；通膨由今年底 4.2% 降至明年底 3.0%", "AI 泡沫破裂估使全球經濟損失 1.7 兆美元，台韓受創最深；若 Fed 再升 2 碼且股市跌 20%，美國成長恐由 1.7% 降至約 0.5%", "明年原油供給過剩估每日 200 萬～500 萬桶，油價可能跌至每桶 50 美元"],
+      watch: "基本情境溫和放緩，但台灣對 AI 出口依賴高，AI 資本支出與 Fed 升息路徑是最大變數",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9940043",
+      time: "2026-12-15 02:54"
+    },
+    {
+      tag: "國際",
+      title: "G20 峰會恐首度無聯合宣言：巴西、中國抵制放寬最惠國待遇措辭",
+      points: ["若破局，將是 2008 年首屆峰會以來首次未能發表聯合宣言", "巴西、中國要求刪除美方草案中放寬 WTO 最惠國待遇原則的措辭，俄、印尼、非盟相繼支持", "美國今年 7 月以強迫勞動為由對 60 個經濟體加徵關稅，巴西、中國列最高級距、額外 12.5%"],
+      watch: "多邊貿易規則分歧擴大，差別關稅風險仍在，出口導向經濟體的關稅不確定性難以消除",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9940090",
+      time: "2026-12-15 02:48"
+    },
+    {
+      tag: "產業",
+      title: "無人機成新興戰略產業：國防與海軍採購案合計 682 億元，明年產值估破 300 億元",
+      points: ["國防部 12/14 公告約 321.94 億元採購案，五型共 2,299 套無人機系統", "政府規劃六年投入 2,400 億元發展國防自主及無人載具產業", "工研院估今年台灣無人機產值約 221.9 億元，明年可望突破 300 億元"],
+      watch: "政策訂單帶動規模化，下一階段重點在量產效率、成本控制與國際市場拓展",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9940029",
+      time: "2026-12-15 02:26"
+    },
+    {
+      tag: "歐股",
+      title: "歐股收盤漲跌互見，市場靜待本周 ECB 利率決策與通膨數據",
+      points: ["英國 FTSE 100 跌 0.31% 收 10,757.71 點", "德國 DAX 漲 0.17% 收 25,358.32 點；法國 CAC 40 跌 0.17% 收 8,216.08 點"],
+      watch: "ECB 決策與歐元區通膨數據將影響歐元與美元指數走勢，間接牽動亞幣匯率",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9940211",
+      time: "2026-12-15 02:12"
+    },
+    {
+      tag: "利率",
+      title: "德意志銀行：預計 Fed 將於明年 1 月和 3 月升息",
+      points: ["依標題整理：德銀預估 Fed 1 月、3 月各升息一次"],
+      watch: "升息預期若持續上修，美元與美債短端殖利率易偏強，對新台幣與科技股評價形成壓力",
+      source: "Google 新聞",
+      url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcDdQbkt6aGc4aFVaZHVUY3QwN2d5VTV5ZmNOc0tSMjFBaWVJekJ4bzZXeEpFM2xMVmZCSWgzZzBDVFZNQ0wxMU9lOUU5MVlqQm4wZ19hVWRjZWRUVjdfVzF3TjhQcHYyLTR2b0FFcmtOdWpTam5pOU1kV3RGM0JUSWRiRVI3QTJhMWpaeWI3cWZmeVNVckE0SHBaYmhFLWFxOUNSRUFuQWt3eWNKMW52bHVBb1R6RjZWek54ZURpLVdqWVZUclJCdFBqV2txQQ?oc=5",
+      time: "2026-12-15 02:11"
+    },
+    {
+      tag: "日本",
+      title: "日本國會通過食品飲料消費稅由 8% 降至 1%，明年 4 月起實施兩年",
+      points: ["參議院以 126 對 117 票通過，稅率由 8% 降至 1%、為期兩年", "首相高市早苗承諾控制公債發行規模，以維持市場信任"],
+      watch: "減稅擴大財政壓力，日本公債供給與日債殖利率走向是日圓與日股的觀察重點",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9939941",
+      time: "2026-12-15 01:56"
+    },
+    {
+      tag: "產業",
+      title: "油價回落至 8 月來低點，航空業看好 2027 年客貨運",
+      points: ["12/11 WTI 原油收每桶 77.20 美元、布蘭特收 84.77 美元，同步跌逾 5%，創 8 月以來新低", "國內航空業者看好明年客運：年末旅遊需求延續、AI 產業帶動商務差旅", "貨運：AI 伺服器與高科技產品需求延續，支撐北美及歐洲航線運價"],
+      watch: "燃油成本下降有利航空獲利，但中東情勢若再升溫，油價反彈風險仍需留意",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9939800",
+      time: "2026-12-14 23:44"
+    },
+    {
+      tag: "匯率",
+      title: "美元維持在 21 個月高點附近，市場估 Fed 1 月升息機率 80%",
+      points: ["依標題整理：美元指數在 21 個月高點附近", "市場預估 Fed 1 月升息機率約 80%"],
+      watch: "強勢美元延續，新台幣偏貶壓力與外資匯出動向是台股資金面觀察重點",
+      source: "Google 新聞",
+      url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbmtjM0lKd0cxZGJxY3NCcnpSZEFndlpmYnBLY0EtRGhOMlI2dXZvaHBQV2Zfc1FVRTE0bkJrYUNac01PNjBoaEY4aTlnYmJzbWt5RnBaR2RpZHg5YVdYbmlldVpvZlExc2pxSTMwU25rQmRUMlN0OEQwYVJ4YVE2OWozTzBLN1lqdXJreHZkcFZwcDBBaGxkZmxhMUs2OXNNelBUZmF1Y0dhay1rcEtVOTRuRk1vOE5NRU8waWJzdVFYdGJtWC1fSV8tQTN1M1hLTW9aWjc0M0JjTF9R?oc=5",
+      time: "2026-12-14 21:45"
+    },
     {
       tag: "美股",
       title: "美股早盤走高：標普 +0.6%、那指 +0.9%，本周看 PPI、零售銷售與 AI 大廠財報",
@@ -779,15 +887,6 @@ window.NEWS_DATA = {
       time: "2026-12-10 10:45"
     },
     {
-      tag: "利率",
-      title: "Fed 12 票全數同意升息 1 碼，投顧預期 1 月可能再升息",
-      points: ["利率目標區間升至 4.0%～4.25%，12 位投票官員全數同意", "點陣圖：2027 年 9 位支持升息 2 碼、8 位支持升息 3 碼", "中性利率預估由 3.2% 上調至 3.4%"],
-      watch: "中性利率上修代表高利率可能維持更久，1 月 FOMC 是否續升成為下一個利率與匯率焦點。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5607/9931168",
-      time: "2026-12-10 08:59"
-    },
-    {
       tag: "匯率",
       title: "Fed 升息後日圓貶至 161.68，創 7 月底以來約 4 個半月新低",
       points: ["紐約匯市日圓一度貶至 1 美元兌 161.68 日圓", "為 7 月下旬以來日圓兌美元最低水準", "美日利差擴大預期帶動賣日圓、買美元，之後有回補買盤"],
@@ -804,105 +903,6 @@ window.NEWS_DATA = {
       source: "經濟日報",
       url: "https://money.udn.com/money/story/5599/9931487",
       time: "2026-12-10 11:01"
-    },
-    {
-      tag: "利率",
-      title: "Fed 升息後美 10 年債殖利率反跌至 4.93%，市場已提前定價",
-      points: ["聯準會升息 25 個基點（依標題整理）", "美 10 年期公債殖利率反跌至 4.93%（依標題整理）"],
-      watch: "利多出盡式回落能否延續，留意今晚美國 11 月 CPI 對長債的影響。",
-      source: "CMoney（Google 新聞）",
-      url: "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWEJYU1gweUFoOThxa1gtczdnQ0lQSHRrazZBN1Bod1diQlFuOTRpaEl0WjFyaUpyQ2N2N05fSm9LdkZqZDZwa1ZPMzdPTm5xZ2pMbHZyOGU5aFozZzFRSk5sYmNEbW16bVZ4YVhTb2dDTnN5Y3dhMXlIREpWeUFjNnNISlhqVEt2U3RvTXZzNmU?oc=5",
-      time: "2026-12-10 05:32"
-    },
-    {
-      tag: "期貨",
-      title: "Fed 決策後台指期夜盤收 39,695 點、大漲 1,071 點",
-      points: ["台指期夜盤收 39,695 點、漲 1,071 點；小台收 39,704 點、漲 1,080 點", "電子期收 2,449.15 點、漲 51 點；半導體 30 期收 13,066 點、漲 223 點", "費半期貨收 9,125 點、漲 328.5 點；那斯達克 100 期貨收 26,929 點、漲 432 點"],
-      watch: "夜盤已反映 Fed 結果，日盤另需扣除權值股除息約 55 點，留意跳空後量能是否回溫。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/11112/9930986",
-      time: "2026-12-10 05:17"
-    },
-    {
-      tag: "經濟",
-      title: "11 月出口 927.3 億美元、年增 44.8%，連 37 紅、歷年單月次高",
-      points: ["11 月出口 927.3 億美元，年增 44.8%，連續 37 個月正成長", "財政部預期今年出口將破 9,000 億美元、進口破 7,000 億美元"],
-      watch: "AI 帶動出口動能仍強，可對照明年出口基期墊高後的成長放緩幅度。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5607/9930978",
-      time: "2026-12-10 04:50"
-    },
-    {
-      tag: "能源",
-      title: "經長：核三自主安檢需 18 個月至 2 年，核二再運轉計畫年底前提出",
-      points: ["核安會已通過核三再運轉計畫，台電自主安全檢查預計 18 個月至 2 年完成", "核二廠燃料棒正移出，再運轉計畫預計今年底前提出"],
-      watch: "核電重啟時程牽動中長期電價與產業用電穩定，進度仍待後續審查。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5607/9930978",
-      time: "2026-12-10 04:50"
-    },
-    {
-      tag: "大盤",
-      title: "台股 3 天累跌 2,330 點、量縮觀望，外資連 4 賣、9 日賣超 357.3 億元",
-      points: ["本週以來 3 個交易日累計下跌 2,330 點", "9 日外資賣超 357.3 億元、連 4 賣；三大法人合計賣超 353.3 億元；八大公股行庫買超 119.7 億元", "分析師看上檔 40,456～40,937 點缺口壓力、下檔 36,681 點支撐"],
-      watch: "今日 Fed、輝達動向、美國 CPI 同日登場，量能能否回到 7,000～8,000 億元是止穩關鍵。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5607/9930822",
-      time: "2026-12-10 04:19"
-    },
-    {
-      tag: "美債",
-      title: "外資持有美債比率降至 32%，創 30 年新低",
-      points: ["外資持有美國公債比率降至 32%，為 30 年新低（依標題整理）", "報導指全球資金有「棄債買股」趨勢（依標題整理）"],
-      watch: "海外買盤減弱可能使美債殖利率對供給更敏感，留意標售結果。",
-      source: "Yahoo 股市（Google 新聞）",
-      url: "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNbDh6TldKd1Qzbk0tY3lkSVJJRlphdzhySVVQdkRELTBXaWljYnV0MUxGeGxrT092R0F3LTZTd0RQYlRhc2RrU2JuMnJCNUlfZ2FieEVta043bzZFSWI1cXZVcTBJMl84aGFBNWRWd3o2bHJTN3JFV0R6czdETTBTX29sWG4zWWk3bk5DQ1pYQXA1SE4tRkQ2UXo5NDQxdzZqU3JHRnVIN3RRTThHVGFCOFJHbXFUTHdIa0w4aWYwZEgtdDJ2aW8zcDVqWG9qVkhmMWduaEhmYXR2MDRaeE5iaGk3am03dVZ1ZHdIQW5JZkJrd01uYTNLSE9maUZVVS1xNlExVmU5Wkwwa0wwRUt0SXdBa3ExUzBPV1FPMmpwalM3NHRCNVFiWFRkZDlidUF0UEtFaTg3M0hpOHdfRFk1V284akcwYmlMNDR3dXJwdTRZU2JwZkVNWnlWb242NW43M3pjLUZOZUxzRzQ?oc=5",
-      time: "2026-12-10 04:14"
-    },
-    {
-      tag: "利率",
-      title: "Fed 全票升息 1 碼至 4%～4.25%，點陣圖示明年再升 2 碼",
-      points: ["FOMC 全票通過升息 1 碼，利率區間 4%～4.25%（依標題整理）", "點陣圖顯示明年利率中位數 4.6%，暗示 2027 年再升 2 碼（依標題整理）", "聲明指通膨仍然偏高，川普同時喊話要求低利率（依標題整理）"],
-      watch: "升息幅度符合預期，市場焦點轉向明年升息次數與後續通膨數據。",
-      source: "動區動趨（Google 新聞）",
-      url: "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMy1JQWRVcVV3OVQ0aDhkTXZ5RXVDM0FIU1N5VG1DMEw3VFRxdEVuNFVLeGM1Qk5fa2prVE1mVm8xbHNKb1pZeGtkM1VnOXRVOUZCSUxFdlgtZUFMUUJEUXRyejVqUHFFSnBDV1JmTzNsN25iY2docklUZ0Myd085aTFYeXRwUQ?oc=5",
-      time: "2026-12-10 03:10"
-    },
-    {
-      tag: "產業",
-      title: "研究機構示警記憶體價格一年內觸頂，11 月 NAND 均價跌約 8%",
-      points: ["DRAMeXchange：11 月基準 NAND 平均價格下跌約 8%，標準記憶體合約價為近兩年首見下跌", "TrendForce 預估明年 Q1 NAND 合約價較本季持平至下跌 5%", "法國巴黎銀行把記憶體供需平衡時點由 2028 年中提前至 2027 年中"],
-      watch: "記憶體報價轉弱若擴及 DRAM，將影響半導體族群評價與出口動能。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5612/9930728",
-      time: "2026-12-10 03:02"
-    },
-    {
-      tag: "期貨",
-      title: "外資台指期淨空單增至 97,463 口，期貨商：化解賣壓前維持震盪",
-      points: ["9 日台指期跌 410 點收 38,633 點，逆價差 0.29 點", "外資淨空單增加 378 口至 97,463 口；特定法人淨多單減少 1,836 口至 13,942 口", "12 月第二週結算買權最大 OI 在 40,800 點、賣權在 38,000 點"],
-      watch: "週選結算區間 38,000～40,800 點，可觀察夜盤大漲後外資空單是否回補。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/11112/9930622",
-      time: "2026-12-09 23:26"
-    },
-    {
-      tag: "匯率",
-      title: "美元指數創 19 個月新高，市場上調 Fed 升息路徑預期",
-      points: ["美元指數創 19 個月新高（依標題整理）", "市場同步上調聯準會利率路徑預期（依標題整理）"],
-      watch: "美元走強若延續，新台幣與亞幣承壓，外資匯出動向需留意。",
-      source: "商傳媒（Google News）",
-      url: "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNbnVQWU1QVTAwOVFzbGZmN0ZRaGEwSVI0MVpoaS1FejZiQmlQRkdJLU96d3oyWEtxb3hlMk4wQXJEZFZzdUhtb1FkSUVzQUJxYWotS2JkTGpzY29UN011ZVBvWWpLem9WTHRLb1FhcHlEUzBMZ1Njd2JQbWJnbll5U3J2cWhjT3ZWakRuX3F0bFNBX1RsNThESURxbGVsMzBmX1JfMGdwT0VCWTQzRkZLNjVGelMxeGtRWUxaRExXWkV2WW56dUFDdklkNXh3aUhhTzJSQS15QXZzT2g4WWNoMWZkLXlPdlJBMFJUSDJyUFlVN2tnbVR1Vjd1WHZ1RkQ0QTVkVnJwMmtPZ3lmRjE1ZmVET3RrcjBTWF8zTTU3c3BodDlzQXpncTlpc2VtRHdzTml0b1Q3RDBhWk1BeThQdTBjeXJJTm02SnlNeHZNcWU4XzV6Z1cwSWdRUmh0X1BlbmNMMkd1bW1FOHFOVTNnVXJ6dWZCRmVCZ3o5S2hrTEdFbGNyWGdpc2pjS2UtYl9OUmpsbUI0MmJqMVdmMzdXSHExQjNQcVFJeWc?oc=5",
-      time: "2026-12-09 21:53"
-    },
-    {
-      tag: "產業",
-      title: "中科前 10 月營業額 1.15 兆元、年增 26.3%，全年估破 1.3 兆元新高",
-      points: ["前 10 月營業額 1.15 兆元，較 2025 年同期成長 26.3%", "全年營業額預估突破 1.3 兆元，動能來自 HPC 晶片與記憶體需求", "園區 1.4 奈米新廠首座廠房預計明年 4 月完工裝機、下半年投產"],
-      watch: "園區營收創高反映 AI 半導體投資延續，先進製程擴產時程是設備鏈訂單指標。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5612/9930618",
-      time: "2026-12-09 21:34"
     }
   ]
 };
