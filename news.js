@@ -2,8 +2,125 @@
 // 每則：tag 分類、title 標題、points 數字重點（條列）、watch 觀察重點、source 來源、url 原文
 // 數字會自動加粗顯示。更新方式：替換這個檔案的內容即可。
 window.NEWS_DATA = {
-  updated: "2026-12-21 06:15",
+  updated: "2026-12-21 12:15",
   items: [
+    {
+      tag: "利率",
+      title: "川普再催 Fed 降息 3 個百分點",
+      points: ["川普再度要求聯準會降息 3 個百分點（依標題整理）", "川普聲稱 10 年可為美國賺進 20 兆美元（依標題整理）"],
+      watch: "白宮施壓與 Fed 偏鷹立場分歧，政策不確定性仍高。",
+      source: "鉅亨網（Google News）",
+      url: "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jT01OUExSNjU2QjFGT0RzTk1CRGx4Mk9Ga25fa3p5SEtHYnZ6aXJjYklBU1FPc0NmbE1uNFc1bU5KNVZBUjRQWjRaZGkxMjg?oc=5",
+      time: "2026-12-21 11:25"
+    },
+    {
+      tag: "能源",
+      title: "荷莫茲海峽 2 船遭不明物體擊中起火",
+      points: ["英國海事貿易行動辦公室（UKMTO）通報一艘油輪、一艘散裝船遭擊中起火，暫無傷亡", "戰前全球約 1/5 石油與天然氣經荷莫茲海峽運輸", "中東戰事已逾 9 個月，談判陷入僵局"],
+      watch: "航運安全風險升溫，留意油價與運價、保險成本的連動。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9952745",
+      time: "2026-12-21 11:21"
+    },
+    {
+      tag: "金控",
+      title: "金融類股指數波段跌 27.4%，金控前 11 月獲利年增 23.2%",
+      points: ["金融類股指數由 10/28 的 3,804.79 點跌至 12/16 低點 2,761.17 點，波段跌幅 27.4%", "上市金控前 11 月稅後純益 6,907.1 億元、年增 23.2%，已刷新全年紀錄", "市場預期主要金控 2026 年度現金股利配發率約 64.2%，高於前一年 62.4%；重貼現率升至 2.125% 有利淨利差"],
+      watch: "獲利與股利題材支撐評價，但壽險 OCI 處分利得可否配息仍看主管機關態度。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9952714",
+      time: "2026-12-21 11:11"
+    },
+    {
+      tag: "大盤",
+      title: "台股盤中漲逾 1,100 點、站回月線，10:30 報 39,576 點",
+      points: ["截至 10:30 加權指數漲 1,138.71 點、報 39,576.09 點，站回月線（約 39,100 點）之上", "盤中成交值約新台幣 3,923 億元", "費半 12/16～17 兩日大漲 15.2%，為 2002 年以來最大兩日漲幅"],
+      watch: "盤中數字，仍需觀察收盤能否守住月線；投信提醒 ETF 加速資金流動，震盪幅度恐加大。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9952644",
+      time: "2026-12-21 10:54"
+    },
+    {
+      tag: "國際",
+      title: "日本半導體設備股盤中挫跌，憂美國晶片管制法案擴及設備維護",
+      points: ["東京威力科創、國際電氣盤中一度跌 2.1%、6.6%，Screen 跌近 5%", "上述公司至少三分之一營收來自中國", "美眾院預期周一以快速程序審議，需三分之二多數支持"],
+      watch: "管制若延伸至既有設備維護服務，全球半導體設備鏈對中營收將面臨壓力。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9952618",
+      time: "2026-12-21 10:47"
+    },
+    {
+      tag: "產業",
+      title: "高力：2026 年台灣商用不動產交易估破 3,000 億元創新高",
+      points: ["前三季交易額 2,581 億元，已超過去年全年 1,675 億元", "工業廠房、廠辦與研發辦公室合計逾 2,100 億元、占逾八成；桃竹苗約 1,451 億元、占 56%", "亞太區前三季商用不動產投資 1,670 億美元、年增 13%"],
+      watch: "AI 擴廠帶動廠房需求，但高利率環境下投資轉向重視租金收益。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9952592",
+      time: "2026-12-21 10:37"
+    },
+    {
+      tag: "經濟",
+      title: "Fed 續升息，專家估美國明年衰退機率升至 25%",
+      points: ["聯準會頂住川普壓力續升息（依標題整理）", "專家估美國明年經濟衰退機率升至 25%（依標題整理）"],
+      watch: "升息與 AI 投資放緩若同時發生，景氣下行風險上升。",
+      source: "蕃新聞（Google News）",
+      url: "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TNjYwcjJEWnpYUXlZNFJZbjhTS0NZdEdHRDhNMW9UM1J0NXl0VUptbGpTQkRqUUw5S29uOXQwanZHSWtUNGV2TDZpa2JKRFhtcEE?oc=5",
+      time: "2026-12-21 10:34"
+    },
+    {
+      tag: "管制",
+      title: "新加坡對 Megaspeed 展開新調查，必要時修法防晶片轉運",
+      points: ["新加坡將任命調查專員，具全面權限查閱紀錄", "外媒報導相關網絡協助約 24 萬顆受禁晶片轉往中國", "輝達 2025 財年約 18% 營收在新加坡開立帳單，但實際交付星國不到 2%"],
+      watch: "東南亞晶片轉運監管趨嚴，AI 伺服器出貨東南亞的審查成本可能上升。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9952517",
+      time: "2026-12-21 10:06"
+    },
+    {
+      tag: "黃金",
+      title: "Fed 偏鷹升息壓抑金價，週線挫近 2%、失守 3,700 美元",
+      points: ["金價週線下跌近 2%（依標題整理）", "跌破每盎司 3,700 美元關卡（依標題整理）"],
+      watch: "實質利率上升壓抑金價，中東地緣風險則提供下檔支撐。",
+      source: "商傳媒（Google News）",
+      url: "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOWXlLc01qN1Fhd05wU2I4dVJYdDBGSkJRc3lfZlVZSEkwYVdzeVFyRjctOFVfMDloRGJubXluc2d2dnNiSldhOGl1NkpZYjkycmxGTm5FVkcxSUxOY2VqcEw5MEtGU0R5RHlkOVI3RWNaR0dWRVlvdE9sR3hZMFNvZXRjdHFGaDZLR3pRMmM5TnFmVm9kUVNhaTFielJiNjRTbEZ3Zzg2dTdQd1NpV0pPV0JvRjN2YWpxbF9rZkZTS2JPbXNOQ1d6bXQ1WFlDS3EzOFJUYVU3VWQyNEJfUXpNYmEtQU9kbWR1eXhIOXp0ZGRRN2N2ZWJZZThEZ1U4YVh4SjJ4bWM5eHFEUTgxQnA1SEJRdy1pX05DSWdCSDl6VnRlNFBZY1NRM2hPVGtiMXVIck1KMnBrQjdtejZtQjhGd0doT3pHNC1xSU10U2NITUhuZw?oc=5",
+      time: "2026-12-21 09:48"
+    },
+    {
+      tag: "匯率",
+      title: "新台幣開盤 33.08 元、升 2.5 分",
+      points: ["新台幣兌美元以 33.08 元開盤，較前一交易日升 2.5 分", "開盤交易區間 33.08～33.10 元"],
+      watch: "開盤數字，盤中走勢仍看外資匯出入與美元指數。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9952416",
+      time: "2026-12-21 09:21"
+    },
+    {
+      tag: "產業",
+      title: "小摩下修 2026～2028 年 CoWoS 需求預估各 4%、5%、6%",
+      points: ["預估 CoWoS 月產能 2027 年底 19.5 萬片、2028 年底 22 萬片，新增產能多由委外封測貢獻", "輝達 2026～2028 年 CoWoS 需求預估分別下修 5%、4%、11%；AWS Trn3 放量變慢", "TPU 2027 年出貨小幅下修（載板吃緊），但上調 2028 年整體需求"],
+      watch: "先進封裝需求由「全面上修」轉為「時程延後」，留意供應鏈明年拉貨節奏。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9952405",
+      time: "2026-12-21 09:17"
+    },
+    {
+      tag: "產業",
+      title: "AI 融資轉緊：放款機構縮短 OpenAI 晶片擔保貸款期限",
+      points: ["貸款期限由一般 5 年縮短至最短 3 年，部分私募信貸要求租約到期全額償還", "OpenAI 計劃 2030 年前投入 6,000 億美元於晶片與算力；9 月底現金約 1,300 億美元，今年虧損估 450 億美元", "原擬以 1.4 兆美元估值募資 300 億美元，目標已下修至 200 億美元"],
+      watch: "AI 新創融資成本上升，可能延後算力擴張與雲端業者以晶片擔保的借款。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/123398/9952333",
+      time: "2026-12-21 08:20"
+    },
+    {
+      tag: "經濟",
+      title: "美國防授權法案參院闖關失敗，65 年連續通過紀錄恐中斷",
+      points: ["參院以 56 票對 42 票，未達 60 票門檻；法案規模 1.15 兆美元", "國會預算處估國防裁量性支出較上年度增 2,520 億美元、增幅 28%", "法案將由明年 1 月新國會重審；五角大廈經費可維持至明年 3 月"],
+      watch: "國防支出擴張時程延後，影響軍工與相關資本支出預期。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9952316",
+      time: "2026-12-21 08:13"
+    },
     {
       tag: "大盤",
       title: "封關倒數：法人將年底作帳目標上修至 40,000～42,000 點",
@@ -779,15 +896,6 @@ window.NEWS_DATA = {
       time: "2026-12-16 11:36"
     },
     {
-      tag: "政策",
-      title: "台股盤中重挫逾千點，經長龔明鑫：股市終將反映基本面",
-      points: ["主計總處預估今年經濟成長率 13.28%，可望創 48 年新高；明年逾 6%", "經長：台積電最先進製程、最大產能與完整供應鏈留在台灣", "2030 年前 1.6 奈米、1.4 奈米製程只在台灣生產"],
-      watch: "官方信心喊話偏向安定情緒，盤勢仍看外資期現貨動向。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5607/9943185",
-      time: "2026-12-16 11:31"
-    },
-    {
       tag: "美股",
       title: "美股四大指數連 2 日收黑：核心 PPI 高於預期，道瓊跌 1.62%",
       points: ["道瓊 -1.62%、標普 500 -1.30%、那斯達克 -0.87%、費半 -0.52%", "主因 11 月核心 PPI 高於預期，加深通膨與升息疑慮", "市場關注輝達出口管制趨嚴，晶片銷售模式是否由賣斷轉租賃"],
@@ -795,114 +903,6 @@ window.NEWS_DATA = {
       source: "經濟日報",
       url: "https://money.udn.com/money/story/5607/9943260",
       time: "2026-12-16 11:46"
-    },
-    {
-      tag: "焦點",
-      title: "川習 G20 場邊晚宴約 2.5 小時落幕，互動熱絡但缺實質成果",
-      points: ["今年第 4 度川習會（5 月北京、9 月華府、11 月深圳 APEC）", "晚宴加會談約 2.5 小時，白宮尚未發布摘要；議題含 AI 護欄", "貿易休戰明年 1 月到期，美方葛里爾稱晚宴後未必宣布延長"],
-      watch: "貿易休戰能否正式延長仍待官方文件確認，為年底美中風險變數。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5599/9943109",
-      time: "2026-12-16 11:08"
-    },
-    {
-      tag: "關稅",
-      title: "因應川普關稅，巴西、加拿大、墨西哥同意深化經貿與關鍵礦產合作",
-      points: ["3 國在 G20 場邊建立新合作架構，擴大貿易投資、強化供應鏈", "3 國領袖計劃 2027 年再會面", "墨西哥尋求美國取消汽車、鋼、鋁關稅；美方希望年底前與墨達成協議"],
-      watch: "美洲區域合作升溫，美墨、美加關稅談判進度是後續焦點。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5599/9942909",
-      time: "2026-12-16 10:12"
-    },
-    {
-      tag: "產業",
-      title: "愛立信行動趨勢報告：首批 6G 網路 2030 年商用，2032 年底用戶 5.9 億",
-      points: ["全球 5G 用戶突破 34 億，近 100 家電信商推出 5G SA；2032 年底 5G SA 用戶估 38 億", "5G SA 差異化連接服務年成長 63%", "AI 應用帶動，2031 年上行流量可能達 2025 年的 2～5 倍"],
-      watch: "上行流量與 6G 時程，影響網通設備與基地台中長期資本支出。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5612/9943085",
-      time: "2026-12-16 11:01"
-    },
-    {
-      tag: "產業",
-      title: "前 11 月中國汽車出口量首度突破 1,000 萬輛，國內市場持續萎縮",
-      points: ["依標題整理（內文未能讀取）", "中國前 11 月汽車出口量首度突破 1,000 萬輛", "國內汽車市場同期持續萎縮"],
-      watch: "中國車輛外銷擴張，全球車市價格競爭與貿易摩擦風險升溫。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/120769/9942993",
-      time: "2026-12-16 10:48"
-    },
-    {
-      tag: "房市",
-      title: "中信房屋 Q4 宅調查：59.4% 預期房價持平，閒置資金仍偏好股市",
-      points: ["預期下季房價持平 59.4%、上漲 6～10% 占 18.8%、下跌 6～10% 占 12.6%", "認為「2 年內都不適合購屋」43.5%，低於第 3 季的 50.2%", "有閒置資金時，傾向投入股市比率明顯高於不動產"],
-      watch: "看跌比率走揚、購屋意願小幅回溫，房市仍處盤整築底。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5612/9942839",
-      time: "2026-12-16 09:55"
-    },
-    {
-      tag: "期貨",
-      title: "台指期結算日：外資台指期淨空單突破 9.3 萬口",
-      points: ["依標題整理", "外資台指期淨空單突破 9.3 萬口", "法人示警關鍵支撐若失守，恐再探低點"],
-      watch: "結算後外資空單是否回補，是 1 月合約多空的觀察重點。",
-      source: "Google 新聞",
-      url: "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iektFZ0JjZnZwM2YyQVpKSGJ5b1JIQjhnMnZnQUFDTDJXZkxIUFFISHVVMHZZVzlodGVwdFIwcUVLM0l2NHZ5SFFsSUNHeFVr?oc=5",
-      time: "2026-12-16 08:57"
-    },
-    {
-      tag: "商品",
-      title: "金價跌至每盎司 3,688 美元，市場押注 Fed 1 月再升息",
-      points: ["依標題整理", "金價跌至 3,688 美元", "市場押注聯準會 1 月再度升息，壓抑無息資產"],
-      watch: "升息預期升溫下，美元與實質利率走勢主導金價方向。",
-      source: "Google 新聞",
-      url: "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5idWlVNExCb3ZpRGhjTTN6ek9uTU1Fa3NGeWxqQm40REVoRTlyclRQaW5GZ0EwMjVDcVBFSlZOdEdUeldmbUY4SlJRTDJrRVA4YmxjSHJn?oc=5",
-      time: "2026-12-16 08:36"
-    },
-    {
-      tag: "焦點",
-      title: "今年第 4 度川習會登場：貿易休戰延長、AI 護欄、140 億美元對台軍售成焦點",
-      points: ["美中貿易休戰協議 2027/1/10 到期，美方希望延長、不預期重大成果", "川普擬與習近平討論 AI 安全護欄；晶片出口管制官方稱不列入議程", "140 億美元對台軍售案已擱置數月"],
-      watch: "會談結果影響關稅與科技管制預期，留意台股開盤前的消息面",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5599/9942566",
-      time: "2026-12-16 05:50"
-    },
-    {
-      tag: "能源",
-      title: "荷莫茲海峽原油流量穩健，國際油價跌至 4 個月低點",
-      points: ["西德州原油 1 月期貨跌 1.9%，收每桶 76.08 美元", "布蘭特原油 2 月期貨跌 1.9%，收每桶 83.17 美元"],
-      watch: "油價回落有助緩解能源通膨，但地緣風險仍未解除",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5599/9942560",
-      time: "2026-12-16 05:30"
-    },
-    {
-      tag: "國際",
-      title: "G20 發布「多羅宣言」：17 個受邀國與巴西以外成員背書，刪除放寬最惠國待遇段落",
-      points: ["白宮發布 8 頁「多羅宣言」，巴西拒絕背書，打破 G20 須全體支持的慣例", "美方刪除放寬 WTO 最惠國待遇原則段落後，中國同意支持", "宣言未提氣候變遷，AI 監管僅列自願性國際合作"],
-      watch: "多邊貿易規則仍是角力點，留意後續美方關稅與 WTO 立場",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5599/9942559",
-      time: "2026-12-16 05:27"
-    },
-    {
-      tag: "利率",
-      title: "紐約 Fed 總裁威廉斯：預估 2027 年進一步升息",
-      points: ["Fed 12/9 升息 1 碼，利率區間 4.00%～4.25%", "Fed 點陣圖顯示官員預估 2027 年至少再升息 2 次", "威廉斯：AI 供應鏈帶來的定價壓力成為持續推升通膨的因素"],
-      watch: "高利率預期延續，美元與美債殖利率仍有支撐，壓抑評價面",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5599/9942556",
-      time: "2026-12-16 05:21"
-    },
-    {
-      tag: "期貨",
-      title: "12/15 期交所夜盤：台指期收 35,788 點、跌 196 點，美股期貨同步走弱",
-      points: ["台指期 35,788（-196）、小台 35,851（-133）、微台 35,821（-163）", "道瓊期貨 48,000（-897）、那斯達克 100 期貨 25,702（-446）", "費半期貨 8,921（+28）、黃金期 3,695.1（-12.5）"],
-      watch: "今日 12 月台指期結算，夜盤收在 36,000 點之下，開盤壓力仍在",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/11112/9942555",
-      time: "2026-12-16 05:19"
     }
   ]
 };
