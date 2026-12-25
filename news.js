@@ -2,8 +2,107 @@
 // 每則：tag 分類、title 標題、points 數字重點（條列）、watch 觀察重點、source 來源、url 原文
 // 數字會自動加粗顯示。更新方式：替換這個檔案的內容即可。
 window.NEWS_DATA = {
-  updated: "2026-12-25 06:12",
+  updated: "2026-12-25 12:06",
   items: [
+    {
+      tag: "利率",
+      title: "華爾街對 Fed 2027 年利率預測分歧擴大，鷹鴿差距達 125 個基點",
+      points: ["最鷹派與最鴿派機構的 2027 年利率預測相差 125 個基點，約 5 碼", "依標題整理，未取得各機構預測明細"],
+      watch: "預測分歧大，代表通膨與就業數據公布時，利率期貨波動可能放大。",
+      source: "鉅亨網",
+      url: "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zWUhraU04MWNLUGpEc3A1V1lrc2ZSbWl2YjIwdHM1YTk3QWxsZllXMW1EUXkxR2dDOUJoeGZTaGhuM3I1RXVHN3JneGpHWWs?oc=5",
+      time: "2026-12-25 11:50"
+    },
+    {
+      tag: "法案",
+      title: "晶片管制法案：川普即使不簽，1/2 也將自動生效",
+      points: ["法案在參眾兩院均獲無異議通過，贊成票超過推翻否決所需的 2/3", "國會假期間仍開形式會議，「擱置否決」難以成立，川普不簽也會在 1 月 2 日生效", "川普稱會簽署，但「很多細節由總統決定」，暗示執行力道可能放寬"],
+      watch: "生效幾乎已成定局，變數轉為執行細則與中國反制；台股 28 日復市。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9961908",
+      time: "2026-12-25 11:30"
+    },
+    {
+      tag: "管制",
+      title: "美議員擬 1 月再提《晶片許可法案》，AI 晶片須定期更新授權",
+      points: ["先進 AI 晶片若未定期更新許可將停止運作", "運往新加坡、波斯灣國家等地須多國共同核發許可，點名 8 個可能參與的國家及地區，含台灣，方案之一為 5 方批准", "新一屆國會 1 月 3 日召開，「關聯企業規則」入法等提案也將重新提出"],
+      watch: "目前仍是提案階段，但顯示 2027 年美國對晶片出口的管制方向偏緊。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9961877",
+      time: "2026-12-25 11:15"
+    },
+    {
+      tag: "匯市",
+      title: "美元指數 2026 年估漲近 8%，邁向四年最佳表現",
+      points: ["Fed 緊縮預期支撐，美元指數全年漲幅看近 8%", "依標題整理，未取得內文與計算基準"],
+      watch: "美元偏強對新台幣等亞幣形成壓力，留意 1 月 Fed 會議前的升息預期變化。",
+      source: "LIFE 生活網",
+      url: "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQYWhvS3VXcDhCdGtWaThBbzRpYkszRGh4OENTSm54OENhbXZtSGMwcEhVLWEwd3kxV29nUVBzeEQ0ZTR0N2hQb0RmS2o1Y05iSnY1UXppazlDNEJYNVFnMVYzZmtWa3lYbGpWNkNuTjNXRGxhTUV1QXZ5ZnVEVERkZ0w5ZkxjYnJsdEN2OEx2Vzh5NWF0QzE5ZzVFMElKRWhTOWpXSVNOY25OYWxoMUJXSDVyYU5LQzZsZmlfdENyZjBRMXAxOUU2WEJ1eVNfcFZsSHhtWGQ1Q3JHN1Y4VjB2TUZtR2VlWVZjcklFSTcyQjVxMG45T2czOEF3a1NFcGpXM3d0SU96OHhIcUVEOVo1eVF2aXNhelFzTEp3Z1hKUkZwWGhwQWNXbUQ5S29XRElnZDVzU1ZDdzU2Z1JxWDZVLXYtLUw3d19FZkdCTFAtWlpseG84UVhrNGM5ZkQxSWR2a3pXajFvSGt4dw?oc=5",
+      time: "2026-12-25 10:57"
+    },
+    {
+      tag: "晶片",
+      title: "Counterpoint：晶片管制對台廠先影響合規成本，留意 1/10、2/17",
+      points: ["1 月 10 日：中國 2025 年 10 月擴大稀土管制的暫停期到期", "2 月 17 日前後：現有遠端算力能否取得授權的期限", "合規成本屬營業費用，主要影響營業利益率；若出貨遞延或訂單取消，才會傷及毛利率"],
+      watch: "中國與東南亞客戶占比較高的業者，承受的壓力可能較大。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9961833",
+      time: "2026-12-25 10:45"
+    },
+    {
+      tag: "美債",
+      title: "美 10 年期殖利率重回 5% 以上，國銀估升息循環 2027 年 Q2～Q3 見頂",
+      points: ["Fed 官員態度偏鷹、西德州原油站上每桶 80 美元，推升 2 年期與 10 年期殖利率", "國銀指市場定價此次升息循環整體幅度約 2 碼，明年下半年有機會轉入觀望"],
+      watch: "升息路徑仍取決於通膨數據與 Fed 官員談話，見頂時點為市場預期、並非定論。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5607/9961813",
+      time: "2026-12-25 10:32"
+    },
+    {
+      tag: "商辦",
+      title: "台北 A 級商辦第三季空置率升至 11.62%，單季新增供給創 2017 年來新高",
+      points: ["第三季新增供給 46,411 坪，空置率由 7.17% 升至 11.62%", "高力國際估 2026～2030 年台北市中心新增商辦約 39 萬坪，高峰在 2028～2029 年", "上半年科技業占新簽租賃面積 58%"],
+      watch: "供給高峰還沒到，空置率走勢要看科技業擴租能否延續。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5612/9961773",
+      time: "2026-12-25 10:13"
+    },
+    {
+      tag: "能源",
+      title: "西方八大油商 2026 年獲利估 2,180 億美元，較去年增逾一倍",
+      points: ["去年合計獲利 1,040 億美元；估算採前三季淨利加第四季預測", "布蘭特原油今年均價約每桶 96 美元，4 月高峰逾 138 美元，去年均價 69 美元", "本月稍早油價一度跌至約 85 美元，創四個月新低"],
+      watch: "AJ Bell 認為 2026 年可能是這波油氣循環的獲利高峰，後續看伊朗戰事是否降溫。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9961756",
+      time: "2026-12-25 10:05"
+    },
+    {
+      tag: "日本",
+      title: "日本經產省 2027 年度預算 7.06 兆日圓創新高，約 2 兆投入 AI、半導體",
+      points: ["7.06 兆日圓高於本年度原初預算加上年度追加預算的 5.27 兆日圓", "約 2 兆日圓用於 AI、半導體和機器人，4,000 億日圓用於確保稀土等關鍵礦物", "目標 14 年內帶動官民對關鍵產業投入 370 兆日圓"],
+      watch: "日本政策資金持續流向半導體，留意對設備與材料需求的帶動。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9961674",
+      time: "2026-12-25 09:24"
+    },
+    {
+      tag: "日債",
+      title: "日本內閣通過 2027 年度預算 151.7 兆日圓，規模創史上新高",
+      points: ["較本年度原訂預算增加近 30 兆日圓；新發公債控制在 39.5 兆日圓", "稅收估由 94.1 兆增至 99.8 兆日圓", "債務還本付息以利率 3.9% 估算，由 31.3 兆增至 34.7 兆日圓，創新高"],
+      watch: "新發債低於 40 兆日圓可望暫緩財政疑慮，但利率走升會逐年墊高付息負擔，牽動日債與日圓。",
+      source: "經濟日報",
+      url: "https://money.udn.com/money/story/5599/9961643",
+      time: "2026-12-25 08:48"
+    },
+    {
+      tag: "出口",
+      title: "墨西哥 11 月電子出口暴增 120%，受北美 AI 伺服器需求推升",
+      points: ["11 月電子出口增幅 120%，動能來自北美 AI 伺服器需求", "依標題整理，未取得出口金額與比較基期"],
+      watch: "墨西哥是 AI 伺服器組裝重鎮，出口增速可作為北美需求的觀察指標。",
+      source: "商傳媒",
+      url: "https://news.google.com/rss/articles/CBMilgNBVV95cUxOclppQXpYZnNKQVlPcDFxRjlxV2dhQ0UzcnNFVVVjRzdmVXhFZDF1eXQ2bVlIYXZ1TThpZ3pld0lYdW54cGRyMmx6NDlLT3dSVWtHOUhmWU1USGJKeVN2WVY4REM3cGlYbFVRVDRoRWJtWFRoam8tOTYtOEZNTkxNNlllT0xUeG5IckZySkFMa1lnSEFmZFhubG5pSFFwZ3hyS3hPNW4xVDNsb2g2UnFHNmVqcVlJd0RlWi1ISTNiU29CT2JUMmdzN1ExVUstTkZLSVdLdXd3Uko0UnQ0bFJEN0FWR1hvVEJGUXZ1ZW1ucHEtbGVtX3VESlBTTmtSLU83aUpnSkhSWndUVmNVZzRwSFZtSFcwUGxZOGdYVWdoVkFsVHhUWHBGMmdIUmpDc0Mtdk5JWFhqWk5kUHNkNFRSYXV0Zy1JMF81cnBoR0VnVi1hNmhyY3RXeERZQTU2WG50dXVpNXM0bjM2ejd0a1c3X2ZYemNVVDhZVDlfR2NlaG9BV3FXTVVyLTlFWktNeDd0NEs3SXh3?oc=5",
+      time: "2026-12-25 02:39"
+    },
     {
       tag: "夜盤",
       title: "12/24 夜盤：台指期收 37,988 點、跌 299 點，失守 38,000 點",
@@ -804,105 +903,6 @@ window.NEWS_DATA = {
       source: "鉅亨網",
       url: "https://news.cnyes.com/news/id/6701618",
       time: "2026-12-23 06:54"
-    },
-    {
-      tag: "韓國",
-      title: "三星、SK 海力士中國廠設備許可 12/31 到期，續證添變數",
-      points: ["三星西安廠占其全球 NAND 產量約 40%", "SK 海力士無錫廠占其全球 DRAM 產量約 40%，大連廠占其 NAND 約 30%", "未取得年度許可仍可逐批申請，但採購程序將更繁瑣"],
-      watch: "若續證卡關，可能影響全球記憶體供給與報價走勢。",
-      source: "鉅亨網",
-      url: "https://news.cnyes.com/news/id/6702061",
-      time: "2026-12-23 06:32"
-    },
-    {
-      tag: "美股",
-      title: "美股 22 日收黑：費半重挫 4.57%，那指終結連四紅",
-      points: ["道瓊跌 18.60 點（0.04%）收 49,781.23 點；標普 500 跌 31.09 點（0.42%）收 7,318.07 點", "那斯達克跌 271.30 點（1.08%）收 24,745.98 點；費半跌 462.98 點（4.57%）收 9,662.64 點", "晶片出口管制法案通過、油價走高，10 年期美債殖利率穩居 5% 之上"],
-      watch: "賣壓集中在半導體，留意今日台股電子權值股反應，以及晚間公布的美國 11 月 PCE。",
-      source: "鉅亨網",
-      url: "https://news.cnyes.com/news/id/6701642",
-      time: "2026-12-23 06:11"
-    },
-    {
-      tag: "油價",
-      title: "荷莫茲海峽附近再傳油輪遇襲，國際油價漲逾 3%",
-      points: ["WTI 2 月原油漲 2.67 美元（3.27%），收每桶 84.34 美元", "布倫特 2 月原油漲 3.29 美元（3.63%），收每桶 93.90 美元", "伊朗聲稱又有 4 艘油輪起火；耶誕假期將至，市場交易清淡"],
-      watch: "油價走高可能墊高通膨預期，牽動 Fed 升息路徑；假期量縮也容易放大波動。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5599/9956779",
-      time: "2026-12-23 06:09"
-    },
-    {
-      tag: "匯市",
-      title: "美元指數守在 106 附近，市場估 Fed 1 月升息機率近 83%",
-      points: ["美元指數報 106.12，接近 21 個月高點；先前已連 8 週走升，為 2024 年 11 月以來最長", "FedWatch 顯示 1 月升息 1 碼機率接近 83%", "美元兌日圓報 161.67，處於今年日本當局曾進場干預的區間"],
-      watch: "美國 23 日將公布 11 月 PCE 與第三季 GDP 終值，是美元短線方向的關鍵。",
-      source: "鉅亨網",
-      url: "https://news.cnyes.com/news/id/6701746",
-      time: "2026-12-23 05:30"
-    },
-    {
-      tag: "夜盤",
-      title: "12/22 夜盤：台指期收 38,592 點、跌 334 點",
-      points: ["小台收 38,591 點、跌 335 點；微台收 38,595 點、跌 331 點（漲跌以期交所開盤參考價計）", "電子期收 2,398 點、跌 20.15 點；半導體 30 期收 13,053 點、跌 119 點", "美國費半期貨收 9,730 點、跌 260 點；那斯達克 100 期貨收 27,849 點、跌 240 點"],
-      watch: "夜盤收盤已較 21 時的 38,143 點回升，留意日盤能否守住 38,500 點附近。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/11112/9956733",
-      time: "2026-12-23 05:19"
-    },
-    {
-      tag: "外銷",
-      title: "11 月外銷訂單 1,309.8 億美元創新高，年增 79.4%、連 22 紅",
-      points: ["電子產品 578.4 億美元、年增 104.9%；資訊通信 496.2 億美元、年增 85.1%，雙創單月新高", "經濟部估 12 月 1,231～1,270 億美元，年增 61.6%～66.7%", "全年估 1 兆 1,971 億～1 兆 2,010 億美元，年增約 61%"],
-      watch: "AI 需求仍是主要動能；經濟部預期明年維持正成長，但基期已高、增速將放緩。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/10869/9956517",
-      time: "2026-12-23 02:48"
-    },
-    {
-      tag: "美中",
-      title: "美晶片管制法案細節：銷中 AI 晶片總量不得逾美國市場的 50%",
-      points: ["輝達、超微效能類似 Blackwell 的晶片禁售中國大陸，為期至少 18 個月", "獲准銷往中國大陸與澳門的同款晶片，總量不得超過美國市場供應量的 50%", "彭博報導，美商務部最快未來幾周禁止陸企遠端使用美國境內資料中心的 AI 算力"],
-      watch: "法案仍待川普簽署；供貨須以美國客戶優先，可能影響先進製程產能的分配。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5599/9956567",
-      time: "2026-12-23 02:44"
-    },
-    {
-      tag: "經濟",
-      title: "美國 12 月消費者信心大跌 10.2 點至 92.2，遠低於預期",
-      points: ["經濟評議會指數 92.2，市場預期 101.8；11 月數據由 103.3 下修至 102.4", "預期指數降 9.2 點至 73.8，跌破 80 的衰退警戒線；現況指數降 11.4 點至 119.9", "認為工作機會充足者由 30.1% 降至 26.3%，工作難找者由 17.9% 升至 20.4%"],
-      watch: "信心轉弱與升息預期並存，後續看 1 月 8 日非農就業報告是否印證就業降溫。",
-      source: "鉅亨網",
-      url: "https://news.cnyes.com/news/id/6701950",
-      time: "2026-12-23 00:37"
-    },
-    {
-      tag: "期貨",
-      title: "外資台指期淨空單減 2,322 口至 105,166 口，選擇權籌碼偏保守",
-      points: ["三大法人台指期淨空單減少 193 口至 8,189 口", "1 月選擇權最大未平倉：買權在 42,000 點、賣權在 30,600 點", "12 月第四周周三結算合約最大未平倉：買權 42,900 點、賣權 38,000 點"],
-      watch: "外資淨空單仍逾 10 萬口；今日有周選結算，留意 38,000 點賣權大量區附近的波動。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/11112/9956294",
-      time: "2026-12-22 23:55"
-    },
-    {
-      tag: "利率",
-      title: "郵局定儲利率調升半碼，青安 3.0 利率升至 1.9%",
-      points: ["中華郵政 23 日起定期儲金利率全面調升 0.125 個百分點", "青安 3.0 前三年利率由 1.775% 升至 1.9%，優惠期滿後逐年回升至 2.4%", "公教築巢優利貸由 2.185% 升至 2.31%，為目前市場房貸利率地板價"],
-      watch: "央行升息半碼已傳導到房貸端，留意後續各銀行一般房貸利率的調整。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5613/9956365",
-      time: "2026-12-22 21:19"
-    },
-    {
-      tag: "供應",
-      title: "美伺服器供應鏈新增 68 家業者，中國大陸廠商占 31 家",
-      points: ["DIGITIMES 追蹤逾 2,000 家 EMS 供應鏈業者，今年較 2025 年增加 68 家，其中中國大陸 31 家、台灣 15 家", "分析師指出，成本考量使許多訂單回到中國大陸生產", "若中方限制電力產業用稀土，估美國電廠建置期將由 3 年延長至 4 年"],
-      watch: "稀土限制屬分析師推演，尚非既定政策；電力供給是 AI 資料中心擴建的關鍵。",
-      source: "經濟日報",
-      url: "https://money.udn.com/money/story/5612/9956370",
-      time: "2026-12-22 21:23"
     }
   ]
 };
